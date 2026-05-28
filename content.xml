@@ -1,0 +1,1243 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE ode SYSTEM "content.dtd">
+<ode xmlns="http://www.intef.es/xsd/ode" version="2.0">
+<userPreferences>
+  <userPreference>
+    <key>theme</key>
+    <value>base</value>
+  </userPreference>
+</userPreferences>
+<odeResources>
+  <odeResource>
+    <key>odeId</key>
+    <value>20260528162502MP1BCN</value>
+  </odeResource>
+  <odeResource>
+    <key>odeVersionId</key>
+    <value>20260528162502QRPTUL</value>
+  </odeResource>
+  <odeResource>
+    <key>exe_version</key>
+    <value>4.0.0</value>
+  </odeResource>
+</odeResources>
+<odeProperties>
+  <odeProperty>
+    <key>pp_title</key>
+    <value>Guardianes del Patrimonio: El Mapa Perdido</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_author</key>
+    <value>Juan José García Ferrete</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_description</key>
+    <value>Palabras clave: Orientación, Educación Física, Lebrija, Gamificación, Actionbound</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_lang</key>
+    <value>es</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_license</key>
+    <value>creative commons: attribution - share alike 4.0</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_licenseUrl</key>
+    <value>https://creativecommons.org/licenses/by-sa/4.0/</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_theme</key>
+    <value>base</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_exelearning_version</key>
+    <value>v4.0.0</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_modified</key>
+    <value>1779961434022</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addExeLink</key>
+    <value>true</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addPagination</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addSearchBox</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addAccessibilityToolbar</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addMathJax</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>exportSource</key>
+    <value>true</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_globalFont</key>
+    <value>default</value>
+  </odeProperty>
+</odeProperties>
+<odeNavStructures>
+<odeNavStructure>
+  <odePageId>page-1779961514169-vpdplewh8</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>🏠 Inicio: La Gran Aventura (Presentación, motivación y narrativa)</pageName>
+  <odeNavStructureOrder>1</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>🏠 Inicio: La Gran Aventura (Presentación, motivación y narrativa)</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1779961514169-vpdplewh8</odePageId>
+      <odeBlockId>block-1779961653062-pzbodw5o6</odeBlockId>
+      <blockName>¡Bienvenidos, Guardianes de Lebrija!</blockName>
+      <iconName>stop</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1779961514169-vpdplewh8</odePageId>
+          <odeBlockId>block-1779961653062-pzbodw5o6</odeBlockId>
+          <odeIdeviceId>idevice-1779961653057-u2vyrz31v</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <figure class="exe-figure exe-media position-center" style="width: 300px;" id="fig_1asma0byb">
+<figcaption class="figcaption header"><strong>Mensaje del hombre perdido</strong></figcaption>
+</figure>
+<p>🕵️‍♂️ Misión Especial: El Secreto del Último Explorador<br />¡Atención, equipo de exploración de Sexto!</p>
+<p>Antes de que empecéis a navegar por este mapa digital, guardad unos segundos de silencio y leed con mucha atención el mensaje que nos ha llegado de forma anónima a nuestro colegio. No es una tarea de clase normal... es una llamada de emergencia.</p>
+<p>📜 El Mensaje Encontrado en el Pabellón<audio width="300" height="40" controls="controls" src="{{context_path}}/content/resources/ElevenLabs_2026-05-28T10_06_24_Misioneo perdido_gen_sp100_s50_sb75_se0_b_m2.mp3" data-mce-fragment="1"></audio><br />"A quien encuentre este manuscrito digital... Mi nombre es Capitán Elio y llevo años persiguiendo la pista del mayor tesoro cultural e histórico de Andalucía. Sé que se esconde entre los callejones, las plazas de piedra, los monumentos y los parques de un pueblo legendario: Lebrija.</p>
+<p>He diseñado un mapa secreto con rumbos, códigos ocultos y coordenadas GPS para proteger este legado de los destructores del patrimonio. Sin embargo, en mi última expedición, cometí un grave error: una tormenta me desorientó, perdí mi brújula y mi dispositivo digital se quedó sin batería. He tenido que esconderme y el mapa ha quedado dividido en fragmentos ocultos.</p>
+<p>No puedo recuperarlo solo. Necesito a personas hábiles, que sepan trabajar codo con codo, que sean veloces pero también inteligentes, y que sepan usar la tecnología no para jugar en el sofá, sino para descubrir los misterios del mundo real. ¿Aceptáis el reto de convertiros en los nuevos Guardianes del Patrimonio?"</p>
+<p><br />🗺️ ¿Cuál va a ser vuestra misión?<br />Vuestro objetivo final es reconstruir el mapa perdido y crear una gran yincana digital interactiva (un "Bound") para que otros compañeros y profesores puedan descubrir los secretos de Lebrija mientras hacen deporte. Para conseguirlo, os organizaréis en Equipos de Exploración de 4 miembros y tendréis que superar un entrenamiento muy duro.</p>
+<p>A lo largo de las próximas semanas, vuestro patio de recreo, el gimnasio y finalmente las calles de nuestro pueblo se van a transformar en un gigantesco tablero de juego.</p>
+<p>Aprenderéis a orientaros en el espacio usando las sombras y el sol, por si vuestras pantallas se apagan.<br />Aprenderéis a leer mapas de orientación escolar para cazar códigos QR escondidos en los árboles y las vallas.<br />Viajaréis en el tiempo investigando los monumentos reales de Lebrija.<br />Y finalmente, usaréis vuestras tablets y móviles de forma totalmente segura y responsable para dar vida a los retos que hayáis diseñado.<br />🎒 Las Normas de la Expedición<br />Para avanzar con éxito en esta aventura y no ser descalificados, todos los equipos deben cumplir las 3 Leyes de los Guardianes:</p>
+<p>¡Nadie se queda atrás! El equipo avanza al ritmo de la persona que vaya más lenta. La fuerza de un equipo no se mide por lo rápido que corre su miembro más veloz, sino por cómo se ayudan y se animan entre todos cuando las piernas pesan.<br />Mente crítica y ojos abiertos. La tecnología va a ser vuestra gran aliada (vuestro cuaderno, vuestro GPS, vuestra brújula), pero un buen explorador nunca deja de mirar el mundo real que le rodea. ¡Cuidado con los peatones y respetad siempre las calles de nuestro pueblo!<br />Huella Cero. El patrimonio de Lebrija tiene cientos de años. Pasaremos por sus parques y monumentos como fantasmas: disfrutando de la actividad física pero sin dejar ni rastro de basura, respetando el entorno y a sus vecinos.<br />⚔️ ¿Estáis listos para empezar?<br />En el menú de la izquierda tenéis acceso a toda vuestra ruta de misiones, los recursos digitales que os ayudarán a curar vuestros contenidos y las dianas de evaluación con las que mediréis vuestro éxito.</p>
+<p>Ajustad vuestras zapatillas, activad vuestra mente cooperativa y haced clic en la siguiente sección. ¡La expedición de los Guardianes del Patrimonio comienza ya!</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1779961653057-u2vyrz31v","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<figure class=\"exe-figure exe-media position-center\" style=\"width: 300px;\" id=\"fig_1asma0byb\">\n<figcaption class=\"figcaption header\"><strong>Mensaje del hombre perdido</strong></figcaption>\n</figure>\n<p>🕵️‍♂️ Misión Especial: El Secreto del Último Explorador<br />¡Atención, equipo de exploración de Sexto!</p>\n<p>Antes de que empecéis a navegar por este mapa digital, guardad unos segundos de silencio y leed con mucha atención el mensaje que nos ha llegado de forma anónima a nuestro colegio. No es una tarea de clase normal... es una llamada de emergencia.</p>\n<p>📜 El Mensaje Encontrado en el Pabellón<audio width=\"300\" height=\"40\" controls=\"controls\" src=\"{{context_path}}/content/resources/ElevenLabs_2026-05-28T10_06_24_Misioneo perdido_gen_sp100_s50_sb75_se0_b_m2.mp3\" data-mce-fragment=\"1\"></audio><br />\"A quien encuentre este manuscrito digital... Mi nombre es Capitán Elio y llevo años persiguiendo la pista del mayor tesoro cultural e histórico de Andalucía. Sé que se esconde entre los callejones, las plazas de piedra, los monumentos y los parques de un pueblo legendario: Lebrija.</p>\n<p>He diseñado un mapa secreto con rumbos, códigos ocultos y coordenadas GPS para proteger este legado de los destructores del patrimonio. Sin embargo, en mi última expedición, cometí un grave error: una tormenta me desorientó, perdí mi brújula y mi dispositivo digital se quedó sin batería. He tenido que esconderme y el mapa ha quedado dividido en fragmentos ocultos.</p>\n<p>No puedo recuperarlo solo. Necesito a personas hábiles, que sepan trabajar codo con codo, que sean veloces pero también inteligentes, y que sepan usar la tecnología no para jugar en el sofá, sino para descubrir los misterios del mundo real. ¿Aceptáis el reto de convertiros en los nuevos Guardianes del Patrimonio?\"</p>\n<p><br />🗺️ ¿Cuál va a ser vuestra misión?<br />Vuestro objetivo final es reconstruir el mapa perdido y crear una gran yincana digital interactiva (un \"Bound\") para que otros compañeros y profesores puedan descubrir los secretos de Lebrija mientras hacen deporte. Para conseguirlo, os organizaréis en Equipos de Exploración de 4 miembros y tendréis que superar un entrenamiento muy duro.</p>\n<p>A lo largo de las próximas semanas, vuestro patio de recreo, el gimnasio y finalmente las calles de nuestro pueblo se van a transformar en un gigantesco tablero de juego.</p>\n<p>Aprenderéis a orientaros en el espacio usando las sombras y el sol, por si vuestras pantallas se apagan.<br />Aprenderéis a leer mapas de orientación escolar para cazar códigos QR escondidos en los árboles y las vallas.<br />Viajaréis en el tiempo investigando los monumentos reales de Lebrija.<br />Y finalmente, usaréis vuestras tablets y móviles de forma totalmente segura y responsable para dar vida a los retos que hayáis diseñado.<br />🎒 Las Normas de la Expedición<br />Para avanzar con éxito en esta aventura y no ser descalificados, todos los equipos deben cumplir las 3 Leyes de los Guardianes:</p>\n<p>¡Nadie se queda atrás! El equipo avanza al ritmo de la persona que vaya más lenta. La fuerza de un equipo no se mide por lo rápido que corre su miembro más veloz, sino por cómo se ayudan y se animan entre todos cuando las piernas pesan.<br />Mente crítica y ojos abiertos. La tecnología va a ser vuestra gran aliada (vuestro cuaderno, vuestro GPS, vuestra brújula), pero un buen explorador nunca deja de mirar el mundo real que le rodea. ¡Cuidado con los peatones y respetad siempre las calles de nuestro pueblo!<br />Huella Cero. El patrimonio de Lebrija tiene cientos de años. Pasaremos por sus parques y monumentos como fantasmas: disfrutando de la actividad física pero sin dejar ni rastro de basura, respetando el entorno y a sus vecinos.<br />⚔️ ¿Estáis listos para empezar?<br />En el menú de la izquierda tenéis acceso a toda vuestra ruta de misiones, los recursos digitales que os ayudarán a curar vuestros contenidos y las dianas de evaluación con las que mediréis vuestro éxito.</p>\n<p>Ajustad vuestras zapatillas, activad vuestra mente cooperativa y haced clic en la siguiente sección. ¡La expedición de los Guardianes del Patrimonio comienza ya!</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1779961533019-y88424tba</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>🛡️ Zona del Guardián Digital (Protección de datos, huella digital y derechos)</pageName>
+  <odeNavStructureOrder>1</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>🛡️ Zona del Guardián Digital (Protección de datos, huella digital y derechos)</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1779961533019-y88424tba</odePageId>
+      <odeBlockId>block-1779965565714-dyi7360c9</odeBlockId>
+      <blockName>Tu Escudo de Privacidad en la Red</blockName>
+      <iconName>observe</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1779961533019-y88424tba</odePageId>
+          <odeBlockId>block-1779965565714-dyi7360c9</odeBlockId>
+          <odeIdeviceId>idevice-1779965565692-8ffliadvq</odeIdeviceId>
+          <odeIdeviceTypeName>casestudy</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-casestudy-container">
+  
+        <div class="caseStudyContent">            
+            <div class="CSP-Info mb-3">
+                
+            <dl>
+                <div class="inline"><dt><span title=""></span></dt><dd></dd></div>
+                <div class="inline"><dt><span title=""></span></dt><dd></dd></div>
+            </dl>
+            </div>
+            <div class="CSP-History mb-3" >
+                <p>¡Enhorabuena, explorador/a! Si estás leyendo esto, es porque ya formas parte oficial de la expedición por Lebrija. Pero antes de encender las tablets y los móviles, todo buen Guardián necesita activar su Escudo Digital.</p>
+<p>En esta misión vamos a movernos por las calles utilizando herramientas tecnológicas de geolocalización y fotografía. Por eso, es fundamental que conozcas tus derechos digitales y cómo proteger tus datos personales. En internet, al igual que en la calle real, tu seguridad y la de tus compañeros es lo primero.<audio width="300" height="40" controls="controls" src="{{context_path}}/content/resources/ElevenLabs_2026-05-28T10_55_36_Misioneo perdido_gen_sp100_s50_sb75_se0_b_m2.mp3"></audio></p>
+<p></p>
+            </div>
+            <div class="CSP-Activities mb-3">
+                
+                <div class="CSP-ActivityDiv ">
+                    <div class="CSP-Activity mb-3">
+                        <p>1. ¿Qué es la Huella Digital y por qué debe preocuparnos?<br />Cada vez que subes una foto, buscas algo en internet, escribes un comentario o descargas una app, dejas un rastro invisible que se conoce como Huella Digital. Esa huella habla de ti y se queda en internet para siempre.</p>
+<p>Durante nuestro Gran Raid de Lebrija, trabajaremos con la aplicación Actionbound. Para cuidar tu identidad digital de forma saludable, responsable y sostenible, seguiremos estas normas obligatorias:</p>
+<p>Cuentas Anónimas y Seguras: No introduciremos vuestros nombres reales, apellidos, correos personales ni números de teléfono en la aplicación. Cada equipo utilizará un alias seguro proporcionado por el profesorado (por ejemplo: Exploradores_Lebrija_01).<br />Contraseñas Fuertes: Si creamos perfiles cooperativos, las contraseñas se mantendrán en secreto dentro del equipo y se borrarán al finalizar el trimestre para no dejar rastro.<br />2. Tus Derechos sobre las Imágenes y los Datos Personales<br />La ley de protección de datos (RGPD) nos dice que tú eres el único dueño de tu información personal y de tu propia imagen.</p>
+<p>El derecho a decidir: Aunque estemos haciendo una actividad de Educación Física divertidísima en la Plaza de España o junto al Castillo de Lebrija, nunca debes fotografiar o grabar en vídeo a un compañero o compañera sin pedirle permiso antes.<br />Uso exclusivamente escolar: Las fotos y vídeos que hagamos para superar las misiones del Raid se guardarán de forma segura solo en los dispositivos del colegio. Está completamente prohibido subirlas a redes sociales personales (TikTok, Instagram, WhatsApp) o compartirlas fuera del aula. Al terminar el proyecto, todas las evidencias multimedia se eliminarán de forma sostenible de las tablets.<br />Respeto a la comunidad: En Lebrija nos cruzaremos con vecinos y turistas. Debemos asegurarnos de que en nuestras fotografías o en los mapas de Mapant no aparezcan rostros de personas ajenas al colegio ni matrículas de vehículos. ¡Somos exploradores respetuosos!</p>
+<p></p>
+                    </div>
+                    
+                    <div class="iDevice_buttons feedback-button js-required">
+                        <input type="button" class="CSP-FeedbackBtn feedbacktooglebutton" value="Mostrar retroalimentación">
+                    </div>
+                    <div class="CSP-FeedbackText feedback js-feedback js-hidden" style="display: none;">
+                        <div style="background-color: #f0fdf4; border: 3px dashed #16a34a; border-radius: 12px; padding: 25px; font-family: 'Lato', sans-serif; max-width: 800px; margin: 20px auto; box-shadow: 0 4px 10px rgba(0,0,0,0.05);">
+<div style="text-align: center; margin-bottom: 20px;"><span style="font-size: 45px;">🛡️</span>
+<h3 style="font-family: 'Poppins', sans-serif; color: #15803d; font-size: 24px; margin: 5px 0; text-transform: uppercase; letter-spacing: 1px;">Código de Honor del Guardián Digital</h3>
+<p style="font-size: 14px; color: #166534; font-style: italic; margin: 0;">Cuatro reglas de oro para proteger tus derechos digitales en el Raid</p>
+</div>
+<div style="display: grid; grid-template-columns: 1fr 1fr; gap: 15px;">
+<div style="background: white; padding: 15px; border-radius: 8px; border: 1px solid #bbf7d0;">
+<h4 style="margin: 0 0 5px 0; color: #166534; font-size: 16px;"><span style="color: #16a34a;">1.</span> Identidad Secreta</h4>
+<p style="margin: 0; font-size: 13px; color: #4b5563; line-height: 1.4;">Usa siempre los alias de equipo proporcionados por el profe. Nunca compartas tus apellidos, dirección o colegio en las apps de forma pública.</p>
+</div>
+<div style="background: white; padding: 15px; border-radius: 8px; border: 1px solid #bbf7d0;">
+<h4 style="margin: 0 0 5px 0; color: #166534; font-size: 16px;"><span style="color: #16a34a;">2.</span> Consentimiento Primero</h4>
+<p style="margin: 0; font-size: 13px; color: #4b5563; line-height: 1.4;">Pregunta siempre a tus compañeros antes de pulsar el botón de foto. Si alguien dice "no quiero salir", respétalo de inmediato. ¡Su imagen es suya!</p>
+</div>
+<div style="background: white; padding: 15px; border-radius: 8px; border: 1px solid #bbf7d0;">
+<h4 style="margin: 0 0 5px 0; color: #166534; font-size: 16px;"><span style="color: #16a34a;">3.</span> Almacenamiento Seguro</h4>
+<p style="margin: 0; font-size: 13px; color: #4b5563; line-height: 1.4;">Las evidencias de las pruebas físicas son solo para que el profesor las evalúe en clase. No se comparten por internet ni se envían a amigos.</p>
+</div>
+<div style="background: white; padding: 15px; border-radius: 8px; border: 1px solid #bbf7d0;">
+<h4 style="margin: 0 0 5px 0; color: #166534; font-size: 16px;"><span style="color: #16a34a;">4.</span> Respeto Comunitario</h4>
+<p style="margin: 0; font-size: 13px; color: #4b5563; line-height: 1.4;">Al enfocar los monumentos con Actionbound, cuida que no salgan las caras de los vecinos de Lebrija. Internet debe ser un espacio seguro para todos.</p>
+</div>
+</div>
+<div style="margin-top: 20px; background-color: #dcfce7; padding: 10px; border-radius: 6px; text-align: center; font-size: 12px; color: #14532d; font-weight: bold;">⚠️ ¡Incumplir el código resta puntos de experiencia al escudo de tu equipo! ¡Trabajemos de forma responsable!</div>
+</div>
+                    </div>
+                </div>
+            
+            </div>
+        </div>
+    
+</div>
+]]></htmlView>
+          <jsonProperties><![CDATA[{"id":"idevice-1779965565692-8ffliadvq","typeGame":"Case study","history":"<p>¡Enhorabuena, explorador/a! Si estás leyendo esto, es porque ya formas parte oficial de la expedición por Lebrija. Pero antes de encender las tablets y los móviles, todo buen Guardián necesita activar su Escudo Digital.</p>\n<p>En esta misión vamos a movernos por las calles utilizando herramientas tecnológicas de geolocalización y fotografía. Por eso, es fundamental que conozcas tus derechos digitales y cómo proteger tus datos personales. En internet, al igual que en la calle real, tu seguridad y la de tus compañeros es lo primero.<audio width=\"300\" height=\"40\" controls=\"controls\" src=\"{{context_path}}/content/resources/ElevenLabs_2026-05-28T10_55_36_Misioneo perdido_gen_sp100_s50_sb75_se0_b_m2.mp3\"></audio></p>\n<p></p>","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","activities":[{"activity":"<p>1. ¿Qué es la Huella Digital y por qué debe preocuparnos?<br />Cada vez que subes una foto, buscas algo en internet, escribes un comentario o descargas una app, dejas un rastro invisible que se conoce como Huella Digital. Esa huella habla de ti y se queda en internet para siempre.</p>\n<p>Durante nuestro Gran Raid de Lebrija, trabajaremos con la aplicación Actionbound. Para cuidar tu identidad digital de forma saludable, responsable y sostenible, seguiremos estas normas obligatorias:</p>\n<p>Cuentas Anónimas y Seguras: No introduciremos vuestros nombres reales, apellidos, correos personales ni números de teléfono en la aplicación. Cada equipo utilizará un alias seguro proporcionado por el profesorado (por ejemplo: Exploradores_Lebrija_01).<br />Contraseñas Fuertes: Si creamos perfiles cooperativos, las contraseñas se mantendrán en secreto dentro del equipo y se borrarán al finalizar el trimestre para no dejar rastro.<br />2. Tus Derechos sobre las Imágenes y los Datos Personales<br />La ley de protección de datos (RGPD) nos dice que tú eres el único dueño de tu información personal y de tu propia imagen.</p>\n<p>El derecho a decidir: Aunque estemos haciendo una actividad de Educación Física divertidísima en la Plaza de España o junto al Castillo de Lebrija, nunca debes fotografiar o grabar en vídeo a un compañero o compañera sin pedirle permiso antes.<br />Uso exclusivamente escolar: Las fotos y vídeos que hagamos para superar las misiones del Raid se guardarán de forma segura solo en los dispositivos del colegio. Está completamente prohibido subirlas a redes sociales personales (TikTok, Instagram, WhatsApp) o compartirlas fuera del aula. Al terminar el proyecto, todas las evidencias multimedia se eliminarán de forma sostenible de las tablets.<br />Respeto a la comunidad: En Lebrija nos cruzaremos con vecinos y turistas. Debemos asegurarnos de que en nuestras fotografías o en los mapas de Mapant no aparezcan rostros de personas ajenas al colegio ni matrículas de vehículos. ¡Somos exploradores respetuosos!</p>\n<p></p>","feedback":"<div style=\"background-color: #f0fdf4; border: 3px dashed #16a34a; border-radius: 12px; padding: 25px; font-family: 'Lato', sans-serif; max-width: 800px; margin: 20px auto; box-shadow: 0 4px 10px rgba(0,0,0,0.05);\">\n<div style=\"text-align: center; margin-bottom: 20px;\"><span style=\"font-size: 45px;\">🛡️</span>\n<h3 style=\"font-family: 'Poppins', sans-serif; color: #15803d; font-size: 24px; margin: 5px 0; text-transform: uppercase; letter-spacing: 1px;\">Código de Honor del Guardián Digital</h3>\n<p style=\"font-size: 14px; color: #166534; font-style: italic; margin: 0;\">Cuatro reglas de oro para proteger tus derechos digitales en el Raid</p>\n</div>\n<div style=\"display: grid; grid-template-columns: 1fr 1fr; gap: 15px;\">\n<div style=\"background: white; padding: 15px; border-radius: 8px; border: 1px solid #bbf7d0;\">\n<h4 style=\"margin: 0 0 5px 0; color: #166534; font-size: 16px;\"><span style=\"color: #16a34a;\">1.</span> Identidad Secreta</h4>\n<p style=\"margin: 0; font-size: 13px; color: #4b5563; line-height: 1.4;\">Usa siempre los alias de equipo proporcionados por el profe. Nunca compartas tus apellidos, dirección o colegio en las apps de forma pública.</p>\n</div>\n<div style=\"background: white; padding: 15px; border-radius: 8px; border: 1px solid #bbf7d0;\">\n<h4 style=\"margin: 0 0 5px 0; color: #166534; font-size: 16px;\"><span style=\"color: #16a34a;\">2.</span> Consentimiento Primero</h4>\n<p style=\"margin: 0; font-size: 13px; color: #4b5563; line-height: 1.4;\">Pregunta siempre a tus compañeros antes de pulsar el botón de foto. Si alguien dice \"no quiero salir\", respétalo de inmediato. ¡Su imagen es suya!</p>\n</div>\n<div style=\"background: white; padding: 15px; border-radius: 8px; border: 1px solid #bbf7d0;\">\n<h4 style=\"margin: 0 0 5px 0; color: #166534; font-size: 16px;\"><span style=\"color: #16a34a;\">3.</span> Almacenamiento Seguro</h4>\n<p style=\"margin: 0; font-size: 13px; color: #4b5563; line-height: 1.4;\">Las evidencias de las pruebas físicas son solo para que el profesor las evalúe en clase. No se comparten por internet ni se envían a amigos.</p>\n</div>\n<div style=\"background: white; padding: 15px; border-radius: 8px; border: 1px solid #bbf7d0;\">\n<h4 style=\"margin: 0 0 5px 0; color: #166534; font-size: 16px;\"><span style=\"color: #16a34a;\">4.</span> Respeto Comunitario</h4>\n<p style=\"margin: 0; font-size: 13px; color: #4b5563; line-height: 1.4;\">Al enfocar los monumentos con Actionbound, cuida que no salgan las caras de los vecinos de Lebrija. Internet debe ser un espacio seguro para todos.</p>\n</div>\n</div>\n<div style=\"margin-top: 20px; background-color: #dcfce7; padding: 10px; border-radius: 6px; text-align: center; font-size: 12px; color: #14532d; font-weight: bold;\">⚠️ ¡Incumplir el código resta puntos de experiencia al escudo de tu equipo! ¡Trabajemos de forma responsable!</div>\n</div>","buttonCaption":"Mostrar retroalimentación"}]}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-1779961533019-y88424tba</odePageId>
+      <odeBlockId>block-1779966248594-77hv27dyy</odeBlockId>
+      <blockName>Verdadero o falso</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1779961533019-y88424tba</odePageId>
+          <odeBlockId>block-1779966248594-77hv27dyy</odeBlockId>
+          <odeIdeviceId>idevice-1779966248590-hrm6w1yyi</odeIdeviceId>
+          <odeIdeviceTypeName>trueorfalse</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-trueorfalse-container">
+  
+    <div class="game-evaluation-ids js-hidden" data-id="idevice-1779966248590-hrm6w1yyi" data-evaluationb="false" data-evaluationid=""></div>
+        <div class="TOFP-instructions"><p>Responde todas las preguntas del cuestionario.</p></div>
+        <div class="TOFP-MainContainer" data-instance="idevice-1779966248590-hrm6w1yyi" id="tofPMainContainer-idevice-1779966248590-hrm6w1yyi">
+            <div class="TOFP-GameContainer" id="tofPGameContainer-idevice-1779966248590-hrm6w1yyi">
+                <div class="TOFP-GameScoreBoard TOFP-EHidden">
+                    <div class="TOFP-TimeNumber">
+                        <strong><span class="sr-av">Tiempo por pregunta:</span></strong>
+                        <p id="tofPPTime-idevice-1779966248590-hrm6w1yyi" class="TOFP-PTime">00:00:</p>
+                    </div>
+                </div>
+                <div class="TOFP-MessgeDiv" id="tofPMessageDiv-idevice-1779966248590-hrm6w1yyi">
+                    <div class="TOFP-Message" id="tofPMessage-idevice-1779966248590-hrm6w1yyi"></div>
+                </div>
+                <div class="TOFP-StartGameDiv TOFP-EHidden" id="tofPStartGameDiv-idevice-1779966248590-hrm6w1yyi">
+                    <button  id="tofPStartGame-idevice-1779966248590-hrm6w1yyi" type="button" class="btn btn-primary">Pulsa aquí para empezar</button>
+                </div>
+                <div class="TOFP-Multimedia " id="tofPMultimedia-idevice-1779966248590-hrm6w1yyi">
+                </div>
+                <div class="TOFP-CheckTestDiv TOFP-EHidden" id="tofPCheckTestDiv-idevice-1779966248590-hrm6w1yyi">
+                    <button id="tofPCheckTest-idevice-1779966248590-hrm6w1yyi" type="button" class="btn btn-primary">Comprobar</button>
+                    <button id="tofRebootTest-idevice-1779966248590-hrm6w1yyi" type="button" class="btn btn-primary TOFP-EHidden">¡Prueba otra vez!</button>
+                </div>
+        </div> 
+        <div class="Games-BottonContainer">
+            <div class="Games-GetScore">
+                <input id="tofPSendScore-idevice-1779966248590-hrm6w1yyi" type="button" value="Guardar la puntuación" class="feedbackbutton Games-SendScore" style="display:none"/> <span class="Games-RepeatActivity"></span>
+            </div>
+        </div>
+        <div class="TOFP-After"></div>
+        <div class="questionsMedia" style="display:none"></div>
+</div>
+]]></htmlView>
+          <jsonProperties><![CDATA[{"id":"idevice-1779966248590-hrm6w1yyi","typeGame":"TrueOrFalse","eXeGameInstructions":"<p>Responde todas las preguntas del cuestionario.</p>","eXeIdeviceTextAfter":"","msgs":{"msgStartGame":"Pulsa aquí para empezar","msgTime":"Tiempo por pregunta","msgNoImage":"Pregunta sin imágenes","msgScoreScorm":"La puntuación no se puede guardar porque esta página no forma parte  de un paquete SCORM.","msgEndGameScore":"Comience la partida antes de guardar la puntuación.","msgOnlySaveScore":"¡Solo puede guardar la puntuación una vez!","msgOnlySave":"Solo puede guardar una vez","msgYouScore":"Su puntuación","msgAuthor":"Autoría","msgOnlySaveAuto":"Su puntuación se guardará después de cada pregunta. Solo puede jugar una vez.","msgSaveAuto":"Su puntuación se guardará automáticamente después de cada pregunta.","msgSeveralScore":"Puede guardar la puntuación tantas veces como quiera","msgYouLastScore":"La última puntuación guardada es","msgActityComply":"Ya ha realizado esta actividad.","msgPlaySeveralTimes":"Puede realizar esta actividad cuantas veces quiera","msgUncompletedActivity":"Actividad no completada","msgSuccessfulActivity":"Actividad superada. Puntuación: %s","msgUnsuccessfulActivity":"Actividad no superada. Puntuación: %s","msgTypeGame":"Verdadero o falso","msgFeedback":"Retroalimentación","msgSuggestion":"Sugerencia","msgSolution":"Solución","msgQuestion":"Pregunta","msgTrue":"Verdadero","msgFalse":"Falso","msgOk":"Correcto","msgKO":"Incorrecto","msgShow":"Mostrar","msgHide":"Ocultar","msgCheck":"Comprobar","msgReboot":"¡Prueba otra vez!","msgScore":"Puntuación","msgWeight":"Peso","msgNext":"Siguiente","msgPrevious":"Anterior"},"questionsRandom":false,"percentageQuestions":100,"isTest":false,"time":0,"questionsGame":[{"question":"<p>Puedo subir una foto de mi compañero corriendo por Lebrija a mi Instagram personal</p>","feedback":"","suggestion":"","solution":0},{"question":"<p>Como estamos en la calle haciendo una actividad súper divertida del colegio y los monumentos de Lebrija son públicos, si grabo un vídeo gracioso de mi equipo corriendo o superando una prueba física, puedo subirlo a mi cuenta de TikTok o Instagram para que lo vean mis amigos.</p>","feedback":"<p>❌ ¡Cuidado, Guardián! Recuerda que aunque estés en un espacio público y la actividad sea del colegio, la imagen de tus compañeros les pertenece solo a ellos. El Código de Honor y la ley de protección de datos prohíben subir cualquier imagen o vídeo de la actividad escolar a redes sociales personales. Todas las evidencias deben quedarse guardadas de forma segura y privada únicamente en los dispositivos del centro. ¡Vuelve a repasar el escudo número 3!</p>","suggestion":"","solution":0}],"isScorm":0,"textButtonScorm":"Guardar la puntuación","repeatActivity":true,"weighted":100,"evaluation":false,"evaluationID":"","showSlider":false,"ideviceId":"idevice-1779966248590-hrm6w1yyi"}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1779961546198-h9bkt9bj3</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>🗺️ Mapa de la Expedición (Línea temporal e infografía del proyecto</pageName>
+  <odeNavStructureOrder>2</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>🗺️ Mapa de la Expedición (Línea temporal e infografía del proyecto</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1779961546198-h9bkt9bj3</odePageId>
+      <odeBlockId>block-1779966424069-j30dh6z6l</odeBlockId>
+      <blockName>El Itinerario de los Guardianes</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1779961546198-h9bkt9bj3</odePageId>
+          <odeBlockId>block-1779966424069-j30dh6z6l</odeBlockId>
+          <odeIdeviceId>idevice-1779966424065-g07db2l1k</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>¡Bienvenido/a a la sala de mapas, explorador/a!</p>
+<p>Para resolver el misterio del Capitán Elio y no perdernos en nuestro camino por Lebrija, necesitamos una ruta clara. La incertidumbre del terreno se vence con una buena organización. Aquí tienes tu Línea Temporal de Misiones: el mapa que os guiará semana a semana a ti y a tu equipo.</p>
+<p>Cada vez que completéis una misión, vuestro/a docente os otorgará el fragmento del mapa correspondiente en el Cuaderno de Séneca. ¡Consúltalo aquí siempre que tengas dudas sobre cuál es el siguiente paso!</p>
+<p>👁️ Alternativa Visual Interactiva (Pauta DUA)</p>
+<div style="font-family: 'Lato', sans-serif; max-width: 900px; margin: 20px auto; padding: 20px; background-color: #fafaf6; border: 2px solid #d4a373; border-radius: 15px; box-shadow: 0 4px 15px rgba(0,0,0,0.05);">
+<div style="display: flex; margin-bottom: 25px; background: white; padding: 20px; border-radius: 10px; border-left: 6px solid #2d5a27; box-shadow: 0 2px 5px rgba(0,0,0,0.05);">
+<div style="font-size: 30px; margin-right: 20px; display: flex; align-items: center;">🧩</div>
+<div>
+<h4 style="margin: 0 0 8px 0; font-family: 'Poppins', sans-serif; color: #2d5a27; font-size: 18px;">📍 Misión 1: El Mensaje de Socorro y el Mapa Secreto</h4>
+<p style="margin: 0 0 8px 0; font-size: 14px; color: #4b5563; line-height: 1.5;"><strong>La Tarea:</strong> Cooperar con toda la clase para resolver el rompecabezas gigante impreso y activar el mensaje del explorador perdido.</p>
+<div style="font-size: 12px; color: #1e293b;">⏱️ <strong>Tiempo:</strong> Semana 1 (Sesión 1 - 20 min) | 👥 <strong>Grupo:</strong> Gran Grupo (Toda la clase) | 🏫 <strong>Espacio:</strong> Pabellón Polideportivo | 🛠️ <strong>Herramienta:</strong> Mural Blockposter</div>
+</div>
+</div>
+<div style="display: flex; margin-bottom: 25px; background: white; padding: 20px; border-radius: 10px; border-left: 6px solid #4f46e5; box-shadow: 0 2px 5px rgba(0,0,0,0.05);">
+<div style="font-size: 30px; margin-right: 20px; display: flex; align-items: center;">🧭</div>
+<div>
+<h4 style="margin: 0 0 8px 0; font-family: 'Poppins', sans-serif; color: #4f46e5; font-size: 18px;">📍 Misión 2: Perdiendo el Norte</h4>
+<p style="margin: 0 0 8px 0; font-size: 14px; color: #4b5563; line-height: 1.5;"><strong>La Tarea:</strong> Aprender rumbos y orientación espacial usando el sol y las sombras del patio. Debatiremos de forma crítica sobre qué pasa cuando nos quedamos sin batería o cobertura de GPS.</p>
+<div style="font-size: 12px; color: #1e293b;">⏱️ <strong>Tiempo:</strong> Semana 1 (Sesión 1 y 2 - 60 min totales) | 👥 <strong>Grupo:</strong> Parejas y Equipos de 4 | 🏫 <strong>Espacio:</strong> Patio y Gimnasio | 🛠️ <strong>Herramienta:</strong> Brújulas Analógicas</div>
+</div>
+</div>
+<div style="display: flex; margin-bottom: 25px; background: #fff7ed; padding: 20px; border-radius: 10px; border-left: 6px solid #f97316; border: 1px solid #fed7aa; box-shadow: 0 2px 5px rgba(0,0,0,0.05);">
+<div style="font-size: 30px; margin-right: 20px; display: flex; align-items: center;">🏃‍♂️</div>
+<div>
+<h4 style="margin: 0 0 8px 0; font-family: 'Poppins', sans-serif; color: #ea580c; font-size: 18px;">📍 Misión 3: El Entrenamiento de los Guardianes (¡Primer Reto Físico!)</h4>
+<p style="margin: 0 0 8px 0; font-size: 14px; color: #4b5563; line-height: 1.5;"><strong>La Tarea:</strong> Realizar un Raid de orientación de entrenamiento dentro del recinto escolar. Tu equipo deberá localizar balizas en el plano, escanear códigos QR rápidos y superar pequeños desafíos físicos dosificando el esfuerzo aeróbico.</p>
+<div style="font-size: 12px; color: #1e293b;">⏱️ <strong>Tiempo:</strong> Semana 2 (Sesión 3 - 60 min) | 👥 <strong>Grupo:</strong> Equipos Cooperativos de 4 | 🏫 <strong>Espacio:</strong> Todo el Centro Escolar | 🛠️ <strong>Herramienta:</strong> Mapa Mapant + Lector QR</div>
+</div>
+</div>
+<div style="display: flex; margin-bottom: 25px; background: white; padding: 20px; border-radius: 10px; border-left: 6px solid #06b6d4; box-shadow: 0 2px 5px rgba(0,0,0,0.05);">
+<div style="font-size: 30px; margin-right: 20px; display: flex; align-items: center;">🏛️</div>
+<div>
+<h4 style="margin: 0 0 8px 0; font-family: 'Poppins', sans-serif; color: #0891b2; font-size: 18px;">📍 Misión 4: Arquitectos del Raid</h4>
+<p style="margin: 0 0 8px 0; font-size: 14px; color: #4b5563; line-height: 1.5;"><strong>La Tarea:</strong> ¡Fase creativa y colaborativa! Cada equipo elige un monumento histórico de Lebrija. Debéis investigar su historia, redactar una pista enigmática y diseñar un reto motriz saludable que programaremos en la app.</p>
+<div style="font-size: 12px; color: #1e293b;">⏱️ <strong>Tiempo:</strong> Semana 2 (Sesión 4) y Semana 3 (Sesión 5) | 👥 <strong>Grupo:</strong> Equipos con Roles Asignados | 🏫 <strong>Espacio:</strong> Aula de Informática | 🛠️ <strong>Herramienta:</strong> Google Docs + Actionbound Web</div>
+</div>
+</div>
+<div style="display: flex; margin-bottom: 25px; background: #f0fdf4; padding: 20px; border-radius: 10px; border: 1px solid #bbf7d0; border-left: 6px solid #16a34a; box-shadow: 0 2px 5px rgba(0,0,0,0.05);">
+<div style="font-size: 30px; margin-right: 20px; display: flex; align-items: center;">🚀</div>
+<div>
+<h4 style="margin: 0 0 8px 0; font-family: 'Poppins', sans-serif; color: #166534; font-size: 18px;">📍 Misión 5: El Gran Desafío: ¡El Raid de Lebrija!</h4>
+<p style="margin: 0 0 8px 0; font-size: 14px; color: #4b5563; line-height: 1.5;"><strong>La Tarea:</strong> Día del evento real en el medio urbano. Recorreréis las calles y parques de Lebrija de forma autónoma solucionando las misiones creadas por vuestros compañeros. ¡Es obligatorio correr unidos y respetar las normas viales!</p>
+<div style="font-size: 12px; color: #1e293b;">⏱️ <strong>Tiempo:</strong> Semana 3 (Sesiones 6 y 7 - 120 min) | 👥 <strong>Grupo:</strong> Equipos de 4 (¡Siempre juntos!) | 🏫 <strong>Espacio:</strong> Calles y Parques de Lebrija | 🛠️ <strong>Herramienta:</strong> App Actionbound (Modo Offline)</div>
+</div>
+</div>
+<div style="display: flex; background: white; padding: 20px; border-radius: 10px; border-left: 6px solid #64748b; box-shadow: 0 2px 5px rgba(0,0,0,0.05);">
+<div style="font-size: 30px; margin-right: 20px; display: flex; align-items: center;">⚖️</div>
+<div>
+<h4 style="margin: 0 0 8px 0; font-family: 'Poppins', sans-serif; color: #475569; font-size: 18px;">📍 Misión 6: El Consejo de Sabios</h4>
+<p style="margin: 0 0 8px 0; font-size: 14px; color: #4b5563; line-height: 1.5;"><strong>La Tarea:</strong> Momento de la reflexión crítica y la evaluación final. Analizaremos nuestro esfuerzo físico, coevaluaremos el trabajo en equipo y rellenaremos las rúbricas de aprendizaje.</p>
+<div style="font-size: 12px; color: #1e293b;">⏱️ <strong>Tiempo:</strong> Semana 4 (Sesión 8 - 30 min) | 👥 <strong>Grupo:</strong> Reflexión Individual | 🏫 <strong>Espacio:</strong> Aula de Referencia | 🛠️ <strong>Herramienta:</strong> Google Forms + Diana Interactiva</div>
+</div>
+</div>
+</div>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1779966424065-g07db2l1k","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>¡Bienvenido/a a la sala de mapas, explorador/a!</p>\n<p>Para resolver el misterio del Capitán Elio y no perdernos en nuestro camino por Lebrija, necesitamos una ruta clara. La incertidumbre del terreno se vence con una buena organización. Aquí tienes tu Línea Temporal de Misiones: el mapa que os guiará semana a semana a ti y a tu equipo.</p>\n<p>Cada vez que completéis una misión, vuestro/a docente os otorgará el fragmento del mapa correspondiente en el Cuaderno de Séneca. ¡Consúltalo aquí siempre que tengas dudas sobre cuál es el siguiente paso!</p>\n<p>👁️ Alternativa Visual Interactiva (Pauta DUA)</p>\n<div style=\"font-family: 'Lato', sans-serif; max-width: 900px; margin: 20px auto; padding: 20px; background-color: #fafaf6; border: 2px solid #d4a373; border-radius: 15px; box-shadow: 0 4px 15px rgba(0,0,0,0.05);\">\n<div style=\"display: flex; margin-bottom: 25px; background: white; padding: 20px; border-radius: 10px; border-left: 6px solid #2d5a27; box-shadow: 0 2px 5px rgba(0,0,0,0.05);\">\n<div style=\"font-size: 30px; margin-right: 20px; display: flex; align-items: center;\">🧩</div>\n<div>\n<h4 style=\"margin: 0 0 8px 0; font-family: 'Poppins', sans-serif; color: #2d5a27; font-size: 18px;\">📍 Misión 1: El Mensaje de Socorro y el Mapa Secreto</h4>\n<p style=\"margin: 0 0 8px 0; font-size: 14px; color: #4b5563; line-height: 1.5;\"><strong>La Tarea:</strong> Cooperar con toda la clase para resolver el rompecabezas gigante impreso y activar el mensaje del explorador perdido.</p>\n<div style=\"font-size: 12px; color: #1e293b;\">⏱️ <strong>Tiempo:</strong> Semana 1 (Sesión 1 - 20 min) | 👥 <strong>Grupo:</strong> Gran Grupo (Toda la clase) | 🏫 <strong>Espacio:</strong> Pabellón Polideportivo | 🛠️ <strong>Herramienta:</strong> Mural Blockposter</div>\n</div>\n</div>\n<div style=\"display: flex; margin-bottom: 25px; background: white; padding: 20px; border-radius: 10px; border-left: 6px solid #4f46e5; box-shadow: 0 2px 5px rgba(0,0,0,0.05);\">\n<div style=\"font-size: 30px; margin-right: 20px; display: flex; align-items: center;\">🧭</div>\n<div>\n<h4 style=\"margin: 0 0 8px 0; font-family: 'Poppins', sans-serif; color: #4f46e5; font-size: 18px;\">📍 Misión 2: Perdiendo el Norte</h4>\n<p style=\"margin: 0 0 8px 0; font-size: 14px; color: #4b5563; line-height: 1.5;\"><strong>La Tarea:</strong> Aprender rumbos y orientación espacial usando el sol y las sombras del patio. Debatiremos de forma crítica sobre qué pasa cuando nos quedamos sin batería o cobertura de GPS.</p>\n<div style=\"font-size: 12px; color: #1e293b;\">⏱️ <strong>Tiempo:</strong> Semana 1 (Sesión 1 y 2 - 60 min totales) | 👥 <strong>Grupo:</strong> Parejas y Equipos de 4 | 🏫 <strong>Espacio:</strong> Patio y Gimnasio | 🛠️ <strong>Herramienta:</strong> Brújulas Analógicas</div>\n</div>\n</div>\n<div style=\"display: flex; margin-bottom: 25px; background: #fff7ed; padding: 20px; border-radius: 10px; border-left: 6px solid #f97316; border: 1px solid #fed7aa; box-shadow: 0 2px 5px rgba(0,0,0,0.05);\">\n<div style=\"font-size: 30px; margin-right: 20px; display: flex; align-items: center;\">🏃‍♂️</div>\n<div>\n<h4 style=\"margin: 0 0 8px 0; font-family: 'Poppins', sans-serif; color: #ea580c; font-size: 18px;\">📍 Misión 3: El Entrenamiento de los Guardianes (¡Primer Reto Físico!)</h4>\n<p style=\"margin: 0 0 8px 0; font-size: 14px; color: #4b5563; line-height: 1.5;\"><strong>La Tarea:</strong> Realizar un Raid de orientación de entrenamiento dentro del recinto escolar. Tu equipo deberá localizar balizas en el plano, escanear códigos QR rápidos y superar pequeños desafíos físicos dosificando el esfuerzo aeróbico.</p>\n<div style=\"font-size: 12px; color: #1e293b;\">⏱️ <strong>Tiempo:</strong> Semana 2 (Sesión 3 - 60 min) | 👥 <strong>Grupo:</strong> Equipos Cooperativos de 4 | 🏫 <strong>Espacio:</strong> Todo el Centro Escolar | 🛠️ <strong>Herramienta:</strong> Mapa Mapant + Lector QR</div>\n</div>\n</div>\n<div style=\"display: flex; margin-bottom: 25px; background: white; padding: 20px; border-radius: 10px; border-left: 6px solid #06b6d4; box-shadow: 0 2px 5px rgba(0,0,0,0.05);\">\n<div style=\"font-size: 30px; margin-right: 20px; display: flex; align-items: center;\">🏛️</div>\n<div>\n<h4 style=\"margin: 0 0 8px 0; font-family: 'Poppins', sans-serif; color: #0891b2; font-size: 18px;\">📍 Misión 4: Arquitectos del Raid</h4>\n<p style=\"margin: 0 0 8px 0; font-size: 14px; color: #4b5563; line-height: 1.5;\"><strong>La Tarea:</strong> ¡Fase creativa y colaborativa! Cada equipo elige un monumento histórico de Lebrija. Debéis investigar su historia, redactar una pista enigmática y diseñar un reto motriz saludable que programaremos en la app.</p>\n<div style=\"font-size: 12px; color: #1e293b;\">⏱️ <strong>Tiempo:</strong> Semana 2 (Sesión 4) y Semana 3 (Sesión 5) | 👥 <strong>Grupo:</strong> Equipos con Roles Asignados | 🏫 <strong>Espacio:</strong> Aula de Informática | 🛠️ <strong>Herramienta:</strong> Google Docs + Actionbound Web</div>\n</div>\n</div>\n<div style=\"display: flex; margin-bottom: 25px; background: #f0fdf4; padding: 20px; border-radius: 10px; border: 1px solid #bbf7d0; border-left: 6px solid #16a34a; box-shadow: 0 2px 5px rgba(0,0,0,0.05);\">\n<div style=\"font-size: 30px; margin-right: 20px; display: flex; align-items: center;\">🚀</div>\n<div>\n<h4 style=\"margin: 0 0 8px 0; font-family: 'Poppins', sans-serif; color: #166534; font-size: 18px;\">📍 Misión 5: El Gran Desafío: ¡El Raid de Lebrija!</h4>\n<p style=\"margin: 0 0 8px 0; font-size: 14px; color: #4b5563; line-height: 1.5;\"><strong>La Tarea:</strong> Día del evento real en el medio urbano. Recorreréis las calles y parques de Lebrija de forma autónoma solucionando las misiones creadas por vuestros compañeros. ¡Es obligatorio correr unidos y respetar las normas viales!</p>\n<div style=\"font-size: 12px; color: #1e293b;\">⏱️ <strong>Tiempo:</strong> Semana 3 (Sesiones 6 y 7 - 120 min) | 👥 <strong>Grupo:</strong> Equipos de 4 (¡Siempre juntos!) | 🏫 <strong>Espacio:</strong> Calles y Parques de Lebrija | 🛠️ <strong>Herramienta:</strong> App Actionbound (Modo Offline)</div>\n</div>\n</div>\n<div style=\"display: flex; background: white; padding: 20px; border-radius: 10px; border-left: 6px solid #64748b; box-shadow: 0 2px 5px rgba(0,0,0,0.05);\">\n<div style=\"font-size: 30px; margin-right: 20px; display: flex; align-items: center;\">⚖️</div>\n<div>\n<h4 style=\"margin: 0 0 8px 0; font-family: 'Poppins', sans-serif; color: #475569; font-size: 18px;\">📍 Misión 6: El Consejo de Sabios</h4>\n<p style=\"margin: 0 0 8px 0; font-size: 14px; color: #4b5563; line-height: 1.5;\"><strong>La Tarea:</strong> Momento de la reflexión crítica y la evaluación final. Analizaremos nuestro esfuerzo físico, coevaluaremos el trabajo en equipo y rellenaremos las rúbricas de aprendizaje.</p>\n<div style=\"font-size: 12px; color: #1e293b;\">⏱️ <strong>Tiempo:</strong> Semana 4 (Sesión 8 - 30 min) | 👥 <strong>Grupo:</strong> Reflexión Individual | 🏫 <strong>Espacio:</strong> Aula de Referencia | 🛠️ <strong>Herramienta:</strong> Google Forms + Diana Interactiva</div>\n</div>\n</div>\n</div>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-1779961546198-h9bkt9bj3</odePageId>
+      <odeBlockId>block-1779966598744-omzqahd3x</odeBlockId>
+      <blockName>Sitio web externo</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1779961546198-h9bkt9bj3</odePageId>
+          <odeBlockId>block-1779966598744-omzqahd3x</odeBlockId>
+          <odeIdeviceId>idevice-1779966598741-479yhc7a1</odeIdeviceId>
+          <odeIdeviceTypeName>external-website</odeIdeviceTypeName>
+          <htmlView><![CDATA[]]></htmlView>
+          <jsonProperties></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1779961555941-in774r0g6</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>🎒 El Maletín de Recursos (Herramientas de curación para docentes y alumnos)</pageName>
+  <odeNavStructureOrder>3</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>🎒 El Maletín de Recursos (Herramientas de curación para docentes y alumnos)</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1779961555941-in774r0g6</odePageId>
+      <odeBlockId>block-1779966703617-mfcty5h9u</odeBlockId>
+      <blockName>El maletín de los recursos</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>0</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1779961555941-in774r0g6</odePageId>
+          <odeBlockId>block-1779966703617-mfcty5h9u</odeBlockId>
+          <odeIdeviceId>idevice-1779966703615-2cz1vvvcy</odeIdeviceId>
+          <odeIdeviceTypeName>udl-content</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-udlContent exe-udlContent-engagement"><section class="exe-udlContent-block"><div class="exe-udlContent-content"><div class="exe-udlContent-content-main"><p>¡Bienvenido a tu inventario de equipamiento, Guardián! Todo gran explorador necesita herramientas precisas para no perderse en la naturaleza ni en el entorno digital.</p>
+<p><br></p>
+<p>En este maletín vas a encontrar una selección cuidada de recursos ("curación de contenidos") clasificados en dos compartimentos: herramientas para que los equipos de alumnos investiguen y diseñen el Raid, y herramientas que utilizará el docente para guiaros y evaluar vuestro progreso.</p>
+<div style="font-family: 'Lato', sans-serif; max-width: 900px; margin: 20px auto; padding: 25px; background-color: #f0fdfa; border: 2px solid #0d9488; border-radius: 12px; box-shadow: 0 4px 10px rgba(0,0,0,0.05);">
+<div style="display: flex; align-items: center; margin-bottom: 20px;"><span style="font-size: 35px; margin-right: 15px;">🧒🎒</span>
+<h3 style="font-family: 'Poppins', sans-serif; color: #0f766e; margin: 0; text-transform: uppercase; font-size: 20px; letter-spacing: 0.5px;">Herramientas para los Equipos de Exploración</h3>
+</div>
+<p style="font-size: 14px; color: #334155; margin-bottom: 20px; line-height: 1.5;">Utilizad estos recursos digitales de forma colaborativa durante las misiones del proyecto para investigar de manera crítica y diseñar vuestros desafíos:</p>
+<div style="display: grid; grid-template-columns: 1fr 1fr; gap: 15px;">
+<div style="background: white; padding: 15px; border-radius: 8px; border: 1px solid #99f6e4;">
+<h4 style="margin: 0 0 5px 0; color: #0f766e; font-size: 16px;"><i class="fa-solid fa-file-word" style="color: #0d9488;"></i> Google Docs</h4>
+<p style="margin: 0 0 10px 0; font-size: 13px; color: #4b5563; line-height: 1.4;">Vuestro cuaderno de bitácora en la nube. Aquí redactaréis de forma compartida las pistas históricas del monumento asignado sin necesidad de usar papel físico.</p>
+<span style="display: inline-block; background: #ccfbf1; color: #115e59; font-size: 11px; font-weight: bold; padding: 2px 6px; border-radius: 4px;">Fase 4: Estructuración</span></div>
+<div style="background: white; padding: 15px; border-radius: 8px; border: 1px solid #99f6e4;">
+<h4 style="margin: 0 0 5px 0; color: #0f766e; font-size: 16px;"><i class="fa-solid fa-mobile-screen-button" style="color: #0d9488;"></i> App Actionbound</h4>
+<p style="margin: 0 0 10px 0; font-size: 13px; color: #4b5563; line-height: 1.4;">La plataforma de gamificación donde programaréis el mapa y las preguntas. En las calles de Lebrija se utilizará en modo <strong>offline</strong> para ahorrar batería y datos.</p>
+<span style="display: inline-block; background: #ccfbf1; color: #115e59; font-size: 11px; font-weight: bold; padding: 2px 6px; border-radius: 4px;">Fase 5: Aplicación</span></div>
+<div style="background: white; padding: 15px; border-radius: 8px; border: 1px solid #99f6e4;">
+<h4 style="margin: 0 0 5px 0; color: #0f766e; font-size: 16px;"><i class="fa-solid fa-qrcode" style="color: #0d9488;"></i> Lector de Códigos QR</h4>
+<p style="margin: 0 0 10px 0; font-size: 13px; color: #4b5563; line-height: 1.4;">Vuestra llave digital. Escanead los códigos ocultos que encontréis en las balizas del centro educativo para desbloquear los desafíos motrices rápidos en el patio.</p>
+<span style="display: inline-block; background: #ccfbf1; color: #115e59; font-size: 11px; font-weight: bold; padding: 2px 6px; border-radius: 4px;">Fase 3: Exploración</span></div>
+<div style="background: white; padding: 15px; border-radius: 8px; border: 1px solid #99f6e4;">
+<h4 style="margin: 0 0 5px 0; color: #0f766e; font-size: 16px;"><i class="fa-solid fa-square-poll-vertical" style="color: #0d9488;"></i> Google Forms</h4>
+<p style="margin: 0 0 10px 0; font-size: 13px; color: #4b5563; line-height: 1.4;">El formulario final interactivo donde analizaréis críticamente vuestra práctica física, rellenaréis vuestra Diana y coevaluaréis a los demás equipos de forma saludable.</p>
+<span style="display: inline-block; background: #ccfbf1; color: #115e59; font-size: 11px; font-weight: bold; padding: 2px 6px; border-radius: 4px;">Fase 6: Conclusión</span></div>
+</div>
+</div>
+<div style="font-family: 'Lato', sans-serif; max-width: 900px; margin: 20px auto; padding: 25px; background-color: #f8fafc; border: 2px solid #64748b; border-radius: 12px; box-shadow: 0 4px 10px rgba(0,0,0,0.05);">
+<div style="display: flex; align-items: center; margin-bottom: 20px;"><span style="font-size: 35px; margin-right: 15px;">👩‍🏫📋</span>
+<h3 style="font-family: 'Poppins', sans-serif; color: #334155; margin: 0; text-transform: uppercase; font-size: 20px; letter-spacing: 0.5px;">Herramientas del Profesorado (Curación Institucional)</h3>
+</div>
+<p style="font-size: 14px; color: #475569; margin-bottom: 20px; line-height: 1.5;">Banco de recursos técnicos seleccionados estratégicamente para planificar la SdA, realizar el seguimiento del alumnado y evitar duplicidades burocráticas:</p>
+<div style="display: grid; grid-template-columns: 1fr 1fr; gap: 15px;">
+<div style="background: white; padding: 15px; border-radius: 8px; border: 1px solid #cbd5e1;">
+<h4 style="margin: 0 0 5px 0; color: #334155; font-size: 16px;"><i class="fa-solid fa-book-open" style="color: #475569;"></i> Cuaderno de Séneca (y app iAndando)</h4>
+<p style="margin: 0 0 10px 0; font-size: 13px; color: #64748b; line-height: 1.4;">Entorno oficial de la Junta de Andalucía. Permite evaluar por criterios LOMLOE en tiempo real con una tablet o móvil desde los parques de Lebrija mientras se observa el desempeño motriz.</p>
+<span style="display: inline-block; background: #f1f5f9; color: #475569; font-size: 11px; font-weight: bold; padding: 2px 6px; border-radius: 4px;">Uso: Evaluación Oficial</span></div>
+<div style="background: white; padding: 15px; border-radius: 8px; border: 1px solid #cbd5e1;">
+<h4 style="margin: 0 0 5px 0; color: #334155; font-size: 16px;"><i class="fa-solid fa-map" style="color: #475569;"></i> Mapant &amp; Generador QR</h4>
+<p style="margin: 0 0 10px 0; font-size: 13px; color: #64748b; line-height: 1.4;">Herramienta libre para obtener planos cartográficos detallados de orientación y enlazar los desafíos físicos a códigos físicos impresos en papel reciclado de forma sostenible.</p>
+<span style="display: inline-block; background: #f1f5f9; color: #475569; font-size: 11px; font-weight: bold; padding: 2px 6px; border-radius: 4px;">Uso: Diseño Cartográfico</span></div>
+<div style="background: white; padding: 15px; border-radius: 8px; border: 1px solid #cbd5e1;">
+<h4 style="margin: 0 0 5px 0; color: #334155; font-size: 16px;"><i class="fa-solid fa-print" style="color: #475569;"></i> Blockposter</h4>
+<p style="margin: 0 0 10px 0; font-size: 13px; color: #64748b; line-height: 1.4;">Plataforma web para convertir una imagen o mapa digital en un póster gigante dividido en folios A4. Ideal para la fase de motivación sin depender de pantallas en el pabellón.</p>
+<span style="display: inline-block; background: #f1f5f9; color: #475569; font-size: 11px; font-weight: bold; padding: 2px 6px; border-radius: 4px;">Uso: Dinamización Analógica</span></div>
+<div style="background: white; padding: 15px; border-radius: 8px; border: 1px solid #cbd5e1;">
+<h4 style="margin: 0 0 5px 0; color: #334155; font-size: 16px;"><i class="fa-solid fa-chalkboard" style="color: #475569;"></i> Plickers</h4>
+<p style="margin: 0 0 10px 0; font-size: 13px; color: #64748b; line-height: 1.4;">Herramienta de evaluación rápida mediante tarjetas con códigos físicos en el gimnasio. Permite conocer el nivel de asimilación conceptual del alumnado usando un único móvil docente.</p>
+<span style="display: inline-block; background: #f1f5f9; color: #475569; font-size: 11px; font-weight: bold; padding: 2px 6px; border-radius: 4px;">Uso: Evaluación Formativa</span></div>
+</div>
+</div></div></div></section></div>]]></htmlView>
+          <jsonProperties></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-1779961555941-in774r0g6</odePageId>
+      <odeBlockId>block-1779967363025-tc5b7nbof</odeBlockId>
+      <blockName>Material para el alumnado</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1779961555941-in774r0g6</odePageId>
+          <odeBlockId>block-1779967363025-tc5b7nbof</odeBlockId>
+          <odeIdeviceId>idevice-1779967363021-8qug3uxz3</odeIdeviceId>
+          <odeIdeviceTypeName>external-website</odeIdeviceTypeName>
+          <htmlView><![CDATA[      <div id="iframeWebsiteIdevice">       <iframe src="http://linoit.com/users/jgarfer703x/canvases/Actividad%20de%20Juan%20Jos%C3%A9%20Garc%C3%ADa" size="2" width="600" height="300" style="width:100%;">      </iframe>      <div class="iframe-error-message" style="display:none;">No se puede mostrar un iframe en HTTP en una web HTTPS.</div>       </div>      ]]></htmlView>
+          <jsonProperties></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-1779961555941-in774r0g6</odePageId>
+      <odeBlockId>block-1779967027883-2ciex7dta</odeBlockId>
+      <blockName>Sitio web externo</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>2</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1779961555941-in774r0g6</odePageId>
+          <odeBlockId>block-1779967027883-2ciex7dta</odeBlockId>
+          <odeIdeviceId>idevice-1779967027881-l211yly00</odeIdeviceId>
+          <odeIdeviceTypeName>external-website</odeIdeviceTypeName>
+          <htmlView><![CDATA[      <div id="iframeWebsiteIdevice">       <iframe src="https://padlet.com/jgarfer703x/el-maletin-del-profe-9ajt868t8znga17y" size="2" width="600" height="300" style="width:100%;">      </iframe>      <div class="iframe-error-message" style="display:none;">No se puede mostrar un iframe en HTTP en una web HTTPS.</div>       </div>      ]]></htmlView>
+          <jsonProperties></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-1779961555941-in774r0g6</odePageId>
+      <odeBlockId>block-1779967605708-zg44cusk7</odeBlockId>
+      <blockName>Lista de cotejo</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>3</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1779961555941-in774r0g6</odePageId>
+          <odeBlockId>block-1779967605708-zg44cusk7</odeBlockId>
+          <odeIdeviceId>idevice-1779967605707-7dus6f9dr</odeIdeviceId>
+          <odeIdeviceTypeName>checklist</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="listacotejo-IDevice"><div class="listacotejo-instructions CTJ-instructions"><p>Completa la lista de cotejo marcando las casillas al realizar las actividades correspondientes.</p></div><div class="listacotejo-DataGame js-hidden">%E9%B0%E6%EB%E2%F7%D5%F3%FF%F7%B0%A8%B0%D1%FD%E6%F7%F8%FD%B0%BE%B0%FB%F6%B0%A8%B0%FB%F6%F7%E4%FB%F1%F7%BF%A3%A5%A5%AB%AB%A4%A5%A4%A2%A7%A5%A2%A5%BF%A5%F6%E7%E1%A4%F4%AB%F6%E0%B0%BE%B0%E6%FB%E6%FE%F7%B0%A8%B0%C6%FD%F6%FD%B2%FE%FB%E1%E6%FD%B0%BE%B0%E1%E7%F0%E6%FB%E6%FE%F7%B0%A8%B0%B0%BE%B0%FE%F7%E4%F7%FE%E1%B0%A8%C9%E9%B0%E6%EB%E2%F7%B0%A8%B0%A2%B0%BE%B0%FC%FB%E4%F7%FE%B0%A8%B0%A2%B0%BE%B0%FB%E6%F7%FF%B0%A8%B0%AE%F0%B2%F6%F3%E6%F3%BF%E2%F3%E6%FA%BF%E6%FD%BF%FC%FD%F6%F7%AF%CE%B0%A7%BE%A2%BE%A2%CE%B0%B2%F6%F3%E6%F3%BF%FB%FC%F6%F7%EA%BF%FB%FC%BF%FC%FD%F6%F7%AF%CE%B0%A6%CE%B0%AC%A3%BC%B2%D1%FD%FC%F7%EA%FBa%FC%B2%EB%B2%D6%F7%E1%F1%F3%E0%F5%F3%B2%BA%DF%FD%F6%FD%B2%DD%F4%F4%FE%FB%FC%F7%BB%A8%AE%BD%F0%AC%B2-%DA%F7%FF%FD%E1%B2%F3%F0%FB%F7%E0%E6%FD%B2%FE%F3%B2%F3%E2%E2%B2%AE%FB%B2%F6%F3%E6%F3%BF%E2%F3%E6%FA%BF%E6%FD%BF%FC%FD%F6%F7%AF%CE%B0%A7%BE%A2%BE%A2%CE%B0%B2%F6%F3%E6%F3%BF%FB%FC%F6%F7%EA%BF%FB%FC%BF%FC%FD%F6%F7%AF%CE%B0%A4%A7%CE%B0%AC%D3%F1%E6%FB%FD%FC%F0%FD%E7%FC%F6%AE%BD%FB%AC%B2%F7%FC%B2%FC%E7%F7%E1%E6%E0%F3%B2%E6%F3%F0%FE%F7%E6%BD%FFa%E4%FB%FE%B2%EB%B2%F6%F7%E1%F1%F3%E0%F5%F3%F6%FD%B2%F7%FE%B2%C0%F3%FB%F6%B2%F6%F7%B2%DE%F7%F0%E0%FB%F8%F3%B2%F1%FD%FC%B2%FE%F3%B2%E0%F7%F6%B2%C5%FB%BF%D4%FB%B2%F6%F7%FE%B2%F1%FD%FE%F7%F5%FB%FD%B2%E2%F3%E0%F3%B2%E2%FD%F6%F7%E0%B2%F8%E7%F5%F3%E0%B2%F6%F7%E1%E2%E7%7B%E1%B2%F7%FC%B2%FE%F3%B2%F1%F3%FE%FE%F7%B2%E1%FB%FC%B2%F1%FD%FC%E1%E7%FF%FB%E0%B2%F6%F3%E6%FD%E1%B2%FC%FB%B2%E3%E7%F7%F6%F3%E0%FC%FD%E1%B2%E1%FB%FC%B2%F1%FD%F0%F7%E0%E6%E7%E0%F3%AD%B0%BE%B0%E2%FD%FB%FC%E6%E1%B0%A8%B0%B0%EF%BE%E9%B0%E6%EB%E2%F7%B0%A8%B0%A2%B0%BE%B0%FC%FB%E4%F7%FE%B0%A8%B0%A2%B0%BE%B0%FB%E6%F7%FF%B0%A8%B0%AE%F0%B2%F6%F3%E6%F3%BF%E2%F3%E6%FA%BF%E6%FD%BF%FC%FD%F6%F7%AF%CE%B0%A7%BE%A3%BE%A2%CE%B0%B2%F6%F3%E6%F3%BF%FB%FC%F6%F7%EA%BF%FB%FC%BF%FC%FD%F6%F7%AF%CE%B0%A6%CE%B0%AC%A0%BC%B2%D9%FB%E6%B2%D3%FC%F3%FEa%F5%FB%F1%FD%B2%F6%F7%B2%D7%FF%F7%E0%F5%F7%FC%F1%FB%F3%A8%AE%BD%F0%AC%B2-%DE%FE%F7%E4%F3%FF%FD%E1%B2%F7%FC%B2%FE%F3%B2%FF%FD%F1%FA%FB%FE%F3%B2%F7%FE%B2%FF%F3%E2%F3%B2%FB%FF%E2%E0%F7%E1%FD%B2%F7%FC%B2%E2%F3%E2%F7%FE%B2%BA%E2%FD%E0%B2%E1%FB%B2%FE%F3%B2%E6%F7%F1%FC%FD%FE%FD%F5%7F%F3%B2%F4%F3%FE%FE%F3%BB%BE%B2%E7%FC%F3%B2%F0%E0h%F8%E7%FE%F3%B2%F3%FC%F3%FEa%F5%FB%F1%F3%B2%E2%F3%E0%F3%B2%FE%FD%E1%B2%E0%E7%FF%F0%FD%E1%B2%EB%B2%E7%FC%B2%F0%FD%FE%7F%F5%E0%F3%F4%FD%B2%E2%F3%E0%F3%B2%F3%FC%FD%E6%F3%E0%B2%FE%F3%E1%B2%E2%FB%E1%E6%F3%E1%B2%F7%FC%FB%F5%FFs%E6%FB%F1%F3%E1%AD%B0%BE%B0%E2%FD%FB%FC%E6%E1%B0%A8%B0%B0%EF%BE%E9%B0%E6%EB%E2%F7%B0%A8%B0%A2%B0%BE%B0%FC%FB%E4%F7%FE%B0%A8%B0%A2%B0%BE%B0%FB%E6%F7%FF%B0%A8%B0%AE%F0%B2%F6%F3%E6%F3%BF%E2%F3%E6%FA%BF%E6%FD%BF%FC%FD%F6%F7%AF%CE%B0%A7%BE%A0%BE%A2%CE%B0%B2%F6%F3%E6%F3%BF%FB%FC%F6%F7%EA%BF%FB%FC%BF%FC%FD%F6%F7%AF%CE%B0%A6%CE%B0%AC%A1%BC%B2%D0%F3%E6%F7%E0%7F%F3%B2%F3%FE%B2%DFs%EA%FB%FF%FD%A8%AE%BD%F0%AC%B2-%DA%F7%FF%FD%E1%B2%F1%FD%FF%E2%E0%FD%F0%F3%F6%FD%B2%E3%E7%F7%B2%F7%FE%B2%F6%FB%E1%E2%FD%E1%FB%E6%FB%E4%FD%B2%F6%FB%F5%FB%E6%F3%FE%B2%F6%F7%FE%B2%F1%F7%FC%E6%E0%FD%B2%E6%FB%F7%FC%F7%BE%B2%F3%FE%B2%FF%F7%FC%FD%E1%BE%B2%E7%FC%B2%AE%F0%B2%F6%F3%E6%F3%BF%E2%F3%E6%FA%BF%E6%FD%BF%FC%FD%F6%F7%AF%CE%B0%A7%BE%A0%BE%A2%CE%B0%B2%F6%F3%E6%F3%BF%FB%FC%F6%F7%EA%BF%FB%FC%BF%FC%FD%F6%F7%AF%CE%B0%A3%A2%A0%CE%B0%AC%AA%A2%B7%B2%F6%F7%B2%F0%F3%E6%F7%E0%7F%F3%AE%BD%F0%AC%B2%F1%F3%E0%F5%F3%F6%F3%B2%E2%F3%E0%F3%B2%F3%F5%E7%F3%FC%E6%F3%E0%B2%E6%FD%F6%F3%B2%FE%F3%B2%E1%F7%E1%FBa%FC%B2%F6%F7%B2%F1%F3%E0%E0%F7%E0%F3%B2%EB%B2%F5%F7%FD%FE%FD%F1%F3%FE%FB%E8%F3%F1%FBa%FC%AD%B0%BE%B0%E2%FD%FB%FC%E6%E1%B0%A8%B0%B0%EF%CF%BE%B0%FA%F3%E1%DE%FD%F5%FD%B0%A8%F4%F3%FE%E1%F7%BE%B0%E7%E0%FE%DE%FD%F5%FD%B0%A8%B0%B0%BE%B0%FA%F3%E1%D1%FD%FF%FF%E7%FC%FB%E6%EB%B0%A8%F4%F3%FE%E1%F7%BE%B0%E7%E0%FE%D1%FD%FF%FF%E7%FC%FB%E6%EB%B0%A8%B0%B0%BE%B0%FA%F3%E1%D6%F7%F1%FD%E0%F3%E6%FB%E4%F7%B0%A8%F4%F3%FE%E1%F7%BE%B0%E7%E0%FE%D6%F7%F1%FD%E0%F3%E6%FB%E4%F7%B0%A8%B0%B0%BE%B0%E1%F3%E4%F7%D6%F3%E6%F3%B0%A8%F4%F3%FE%E1%F7%BE%B0%E7%E1%F7%E0%D6%F3%E6%F3%B0%A8%F4%F3%FE%E1%F7%BE%B0%F4%FD%FD%E6%F7%E0%B0%A8%B0%D7%E1%E6%F3%B2%AE%F3%B2%FA%E0%F7%F4%AF%FA%E6%E6%E2%E1%A8%BD%BD%F7%E1%BC%E5%FB%F9%FB%E2%F7%F6%FB%F3%BC%FD%E0%F5%BD%E5%FB%F9%FB%BD%DE%FB%E1%E6%F3%CD%F6%F7%CD%F1%FD%FF%E2%E0%FD%F0%F3%F1%FB%B7%D1%A1%B7%D0%A1%FC%AC%FE%FB%E1%E6%F3%B2%F6%F7%B2%F1%FD%E6%F7%F8%FD%AE%BD%F3%AC%B2%E1%F7%B2%F7%FC%F1%E7%F7%FC%E6%E0%F3%B2%F0%F3%F8%FD%B2%E7%FC%F3%B2%FE%FB%F1%F7%FC%F1%FB%F3%AE%BD%F0%E0%AC%AE%F3%B2%FA%E0%F7%F4%AF%FA%E6%E6%E2%A8%BD%BD%F1%E0%F7%F3%E6%FB%E4%F7%F1%FD%FF%FF%FD%FC%E1%BC%FD%E0%F5%BD%FE%FB%F1%F7%FC%E1%F7%E1%BD%F0%EB%BF%E1%F3%BD%A6%BC%A2%AC%D1%E0%F7%F3%E6%FB%E4%F7%B2%D1%FD%FF%FF%FD%FC%E1%B2%C0%F7%F1%FD%FC%FD%F1%FB%FF%FB%F7%FC%E6%FD%BF%D1%FD%FF%E2%F3%E0%E6%FB%E0%B2%FB%F5%E7%F3%FE%B2%A6%BC%A2%B2%DB%FC%E6%F7%E0%FC%F3%E6%FB%FD%FC%F3%FE%B2%DE%FB%F1%F7%FC%E1%F7%AE%BD%F3%AC%B0%BE%B0%E7%E1%F7%C1%F1%FD%E0%F7%B0%A8%F4%F3%FE%E1%F7%BE%B0%FF%E1%F5%E1%B0%A8%E9%B0%FF%E1%F5%D1%FD%FF%E2%FE%FB%E6%B0%A8%B0%D1%FD%FF%E2%FE%F7%E6%F3%F6%F3%E1%B0%BE%B0%FF%E1%F5%D6%FD%FC%F7%B0%A8%B0%DA%F7%F1%FA%FD%B0%BE%B0%FF%E1%F5%DB%FC%C2%E0%FD%F5%E0%F7%E1%E1%B0%A8%B0%D7%FC%B2%E2%E0%FD%F1%F7%E1%FD%B0%BE%B0%FF%E1%F5%C7%FC%E0%F7%F3%FE%FB%E8%F7%F6%B0%A8%B0%C1%FB%FC%B2%F1%FD%FF%E2%FE%F7%E6%F3%E0%B0%BE%B0%FF%E1%F5%E6%F3%E1%F9%DC%E7%FF%F0%F7%E0%B0%A8%B0%DCh%FF%F7%E0%FD%B2%F6%F7%B2%E6%F3%E0%F7%F3%E1%B0%BE%B0%FF%E1%F5%DC%F3%FF%F7%B0%A8%B0%DC%FD%FF%F0%E0%F7%B0%BE%B0%FF%E1%F5%D6%F3%E6%F7%B0%A8%B0%D4%F7%F1%FA%F3%B0%BE%B0%FF%E1%F5%C1%F3%E4%F7%B0%A8%B0%D6%F7%E1%F1%F3%E0%F5%F3%E0%B0%BE%B0%FF%E1%F5%DE%FB%E1%E6%B0%A8%B0%FE%FB%E1%E6%F3%CD%F6%F7%CD%F1%FD%E6%F7%F8%FD%B0%BE%B0%FF%E1%F5%C1%F1%FD%E0%F7%B0%A8%B0%C2%E7%FC%E6%E7%F3%F1%FBa%FC%B0%BE%B0%FF%E1%F5%C5%F7%FB%F5%FA%E6%B0%A8%B0%C2%F7%E1%FD%B0%BE%B0%FF%E1%F5%C2%FD%FB%FC%E6%E1%B0%A8%B0%E2%E7%FC%E6%FD%E1%B0%BE%B0%FF%E1%F5%C2%FD%FB%FC%E6%B0%A8%B0%E2%E7%FC%E6%FD%B0%BE%B0%FF%E1%F5%C0%F7%F0%FD%FD%E6%B0%A8%B0%C0%F7%FB%FC%FB%F1%FB%F3%E0%B0%BE%B0%FF%E1%F5%D6%F7%FE%F7%E6%F7%B0%A8%B0-%C1%F7%F5%E7%E0%FD%B2%E3%E7%F7%B2%F6%F7%E1%F7%F3%B2%F0%FD%E0%E0%F3%E0%B2%E6%FD%F6%FD%E1%B2%FE%FD%E1%B2%F1%F3%FF%E2%FD%E1%B2%F6%F7%FE%B2%F4%FD%E0%FF%E7%FE%F3%E0%FB%FD%AD%B0%EF%EF</div><div class="listacotejo-bns js-hidden">Navegador incompatible</div><div class="listacotejo-extra-content"><p>🚀 ¡Excelente, equipo! Vuestro inventario está completo y vuestro Escudo Digital está al 100%. Ya tenéis el permiso oficial del Capitán Elio para iniciar la expedición por Lebrija. ¡A por todas!</p></div></div>]]></htmlView>
+          <jsonProperties></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1779961586827-ri2o8sw13</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>🏆 El Producto Final: ¡Nuestra App! (Descripción del reto de Actionbound)</pageName>
+  <odeNavStructureOrder>4</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>🏆 El Producto Final: ¡Nuestra App! (Descripción del reto de Actionbound)</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1779961586827-ri2o8sw13</odePageId>
+      <odeBlockId>block-1779968056067-52p49ju3b</odeBlockId>
+      <blockName>El Desafío de los Diseñadores del Raid</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1779961586827-ri2o8sw13</odePageId>
+          <odeBlockId>block-1779968056067-52p49ju3b</odeBlockId>
+          <odeIdeviceId>idevice-1779968056000-6v5ykcdnb</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <div class="exe-text-activity"><p>¡Ha llegado el momento clave de la expedición, Guardianes! No solo vais a jugar a una yincana, sino que os vais a convertir en los desarrolladores oficiales de la misma.</p>
+<p>Vuestro gran reto (Producto Final) consiste en diseñar y programar una estación interactiva digital (un "Bound") dentro de una gran app de orientación comunitaria sobre Lebrija. Cada equipo será responsable de un monumento de nuestro pueblo. Si todos los equipos cumplen con éxito su trabajo, uniremos vuestras misiones y crearemos el Gran Raid de Lebrija, una yincana real a la que podrá jugar cualquier vecino del pueblo o futuros alumnos del colegio.</p>
+<p>Para que la misión funcione, el trabajo no se lo puede cargar una sola persona. Cada miembro del equipo (4 alumnos) asumirá un Rol Obligatorio con superpoderes y responsabilidades únicas:</p>
+<p><br /></p>
+<div style="font-family: 'Lato', sans-serif; max-width: 900px; margin: 20px auto; display: grid; grid-template-columns: 1fr 1fr; gap: 15px;">
+<div style="background: #fffdf5; padding: 15px; border-radius: 8px; border: 2px solid #d4a373;">
+<h4 style="margin: 0 0 5px 0; color: #b45309; font-family: 'Poppins', sans-serif; font-size: 16px;">🗺️ El/La Cartógrafo/a</h4>
+<p style="margin: 0; font-size: 13px; color: #4b5563; line-height: 1.4;"><strong>Tu misión:</strong> Encargarte del mapa físico de <em>Mapant</em> y de orientar al grupo con la brújula en la calle. En la app móvil, eres el responsable de marcar las coordenadas GPS exactas donde se esconde vuestro reto.</p>
+</div>
+<div style="background: #fffdf5; padding: 15px; border-radius: 8px; border: 2px solid #d4a373;">
+<h4 style="margin: 0 0 5px 0; color: #b45309; font-family: 'Poppins', sans-serif; font-size: 16px;">📜 El/La Historiador/a</h4>
+<p style="margin: 0; font-size: 13px; color: #4b5563; line-height: 1.4;"><strong>Tu misión:</strong> Investigar la información del monumento asignado (Plaza de España, Castillo, San Benito...). Redactarás la pista enigmática en el Google Docs compartido cuidando la ortografía y el rigor histórico.</p>
+</div>
+<div style="background: #fffdf5; padding: 15px; border-radius: 8px; border: 2px solid #d4a373;">
+<h4 style="margin: 0 0 5px 0; color: #b45309; font-family: 'Poppins', sans-serif; font-size: 16px;">💪 El/La Preparador/a Físico/a</h4>
+<p style="margin: 0; font-size: 13px; color: #4b5563; line-height: 1.4;"><strong>Tu misión:</strong> Diseñar el reto motriz saludable que los otros equipos tendrán que cumplir obligatoriamente al llegar al monumento (ej: 15 saltos de tijera, aguantar el equilibrio en equilibrio estático 20 segundos...). Controlas que el ritmo de carrera sea seguro para todos.</p>
+</div>
+<div style="background: #fffdf5; padding: 15px; border-radius: 8px; border: 2px solid #d4a373;">
+<h4 style="margin: 0 0 5px 0; color: #b45309; font-family: 'Poppins', sans-serif; font-size: 16px;">💻 El/La Responsable Tecnológico/a</h4>
+<p style="margin: 0; font-size: 13px; color: #4b5563; line-height: 1.4;"><strong>Tu misión:</strong> Dominar la plataforma web de <em>Actionbound</em>. Te encargas de introducir los textos de tus compañeros en la web, subir las imágenes libres de derechos y comprobar que el código QR final del juego se genera correctamente.</p>
+</div>
+</div><div class="iDevice_buttons feedback-button js-required"><input type="button" class="feedbacktooglebutton" value="Guía de Construcción: Los 3 Elementos de tu Estación" data-text-a="Guía de Construcción: Los 3 Elementos de tu Estación" data-text-b="Guía de Construcción: Los 3 Elementos de tu Estación"></div><div class="feedback js-feedback js-hidden" style="display: none;"><p>La Pista de Localización (Incertidumbre): Una adivinanza o coordenadas que obliguen al equipo jugador a usar el mapa para descubrir a qué monumento de Lebrija deben dirigirse.<br />El Reto Cultural (Pregunta): Al llegar físicamente al lugar, la app desbloqueará una pregunta tipo test o de buscar un detalle en la fachada del monumento (fomentando la observación del entorno real).<br />El Desafío Físico (Acción Motriz): Una prueba de Educación Física que el equipo debe realizar allí mismo. Para superarla, tendrán que grabarse en vídeo o hacerse una foto grupal demostrando que la han completado (cumpliendo estrictamente el Código de Honor Digital).</p>
+<p><br /></p>
+<div style="background-color: #eff6ff; border-left: 6px solid #3b82f6; padding: 20px; border-radius: 0 8px 8px 0; font-family: 'Lato', sans-serif; max-width: 900px; margin: 20px auto;">
+<h4 style="margin: 0 0 10px 0; color: #1d4ed8; font-family: 'Poppins', sans-serif; font-size: 18px;"><i class="fa-solid fa-circle-check"></i> El Sello de Calidad de los Guardianes</h4>
+<p style="margin: 0 0 8px 0; font-size: 14px; color: #1e3a8a; line-height: 1.5;">Para que vuestra estación sea integrada en la app definitiva, revisad que cumple con esto:</p>
+<ul style="margin: 0; padding-left: 20px; font-size: 13px; color: #1e40af; line-height: 1.6;">
+<li><strong>Inclusiva:</strong> El reto físico diseñado debe poder ser realizado por cualquier compañero de la clase, adaptando las normas si alguien lo necesita (pauta DUA).</li>
+<li><strong>Ecosostenible:</strong> La prueba no puede ensuciar las calles ni molestar a los vecinos de Lebrija.</li>
+<li><strong>Derechos de Autor:</strong> Si utilizáis imágenes históricas del monumento dentro de la app, debéis indicar de dónde las habéis sacado y que tengan licencia libre (Creative Commons).</li>
+</ul>
+</div></div></div>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1779968056000-6v5ykcdnb","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<div class=\"exe-text-activity\"><p>¡Ha llegado el momento clave de la expedición, Guardianes! No solo vais a jugar a una yincana, sino que os vais a convertir en los desarrolladores oficiales de la misma.</p>\n<p>Vuestro gran reto (Producto Final) consiste en diseñar y programar una estación interactiva digital (un \"Bound\") dentro de una gran app de orientación comunitaria sobre Lebrija. Cada equipo será responsable de un monumento de nuestro pueblo. Si todos los equipos cumplen con éxito su trabajo, uniremos vuestras misiones y crearemos el Gran Raid de Lebrija, una yincana real a la que podrá jugar cualquier vecino del pueblo o futuros alumnos del colegio.</p>\n<p>Para que la misión funcione, el trabajo no se lo puede cargar una sola persona. Cada miembro del equipo (4 alumnos) asumirá un Rol Obligatorio con superpoderes y responsabilidades únicas:</p>\n<p><br /></p>\n<div style=\"font-family: 'Lato', sans-serif; max-width: 900px; margin: 20px auto; display: grid; grid-template-columns: 1fr 1fr; gap: 15px;\">\n<div style=\"background: #fffdf5; padding: 15px; border-radius: 8px; border: 2px solid #d4a373;\">\n<h4 style=\"margin: 0 0 5px 0; color: #b45309; font-family: 'Poppins', sans-serif; font-size: 16px;\">🗺️ El/La Cartógrafo/a</h4>\n<p style=\"margin: 0; font-size: 13px; color: #4b5563; line-height: 1.4;\"><strong>Tu misión:</strong> Encargarte del mapa físico de <em>Mapant</em> y de orientar al grupo con la brújula en la calle. En la app móvil, eres el responsable de marcar las coordenadas GPS exactas donde se esconde vuestro reto.</p>\n</div>\n<div style=\"background: #fffdf5; padding: 15px; border-radius: 8px; border: 2px solid #d4a373;\">\n<h4 style=\"margin: 0 0 5px 0; color: #b45309; font-family: 'Poppins', sans-serif; font-size: 16px;\">📜 El/La Historiador/a</h4>\n<p style=\"margin: 0; font-size: 13px; color: #4b5563; line-height: 1.4;\"><strong>Tu misión:</strong> Investigar la información del monumento asignado (Plaza de España, Castillo, San Benito...). Redactarás la pista enigmática en el Google Docs compartido cuidando la ortografía y el rigor histórico.</p>\n</div>\n<div style=\"background: #fffdf5; padding: 15px; border-radius: 8px; border: 2px solid #d4a373;\">\n<h4 style=\"margin: 0 0 5px 0; color: #b45309; font-family: 'Poppins', sans-serif; font-size: 16px;\">💪 El/La Preparador/a Físico/a</h4>\n<p style=\"margin: 0; font-size: 13px; color: #4b5563; line-height: 1.4;\"><strong>Tu misión:</strong> Diseñar el reto motriz saludable que los otros equipos tendrán que cumplir obligatoriamente al llegar al monumento (ej: 15 saltos de tijera, aguantar el equilibrio en equilibrio estático 20 segundos...). Controlas que el ritmo de carrera sea seguro para todos.</p>\n</div>\n<div style=\"background: #fffdf5; padding: 15px; border-radius: 8px; border: 2px solid #d4a373;\">\n<h4 style=\"margin: 0 0 5px 0; color: #b45309; font-family: 'Poppins', sans-serif; font-size: 16px;\">💻 El/La Responsable Tecnológico/a</h4>\n<p style=\"margin: 0; font-size: 13px; color: #4b5563; line-height: 1.4;\"><strong>Tu misión:</strong> Dominar la plataforma web de <em>Actionbound</em>. Te encargas de introducir los textos de tus compañeros en la web, subir las imágenes libres de derechos y comprobar que el código QR final del juego se genera correctamente.</p>\n</div>\n</div><div class=\"iDevice_buttons feedback-button js-required\"><input type=\"button\" class=\"feedbacktooglebutton\" value=\"Guía de Construcción: Los 3 Elementos de tu Estación\" data-text-a=\"Guía de Construcción: Los 3 Elementos de tu Estación\" data-text-b=\"Guía de Construcción: Los 3 Elementos de tu Estación\"></div><div class=\"feedback js-feedback js-hidden\" style=\"display: none;\"><p>La Pista de Localización (Incertidumbre): Una adivinanza o coordenadas que obliguen al equipo jugador a usar el mapa para descubrir a qué monumento de Lebrija deben dirigirse.<br />El Reto Cultural (Pregunta): Al llegar físicamente al lugar, la app desbloqueará una pregunta tipo test o de buscar un detalle en la fachada del monumento (fomentando la observación del entorno real).<br />El Desafío Físico (Acción Motriz): Una prueba de Educación Física que el equipo debe realizar allí mismo. Para superarla, tendrán que grabarse en vídeo o hacerse una foto grupal demostrando que la han completado (cumpliendo estrictamente el Código de Honor Digital).</p>\n<p><br /></p>\n<div style=\"background-color: #eff6ff; border-left: 6px solid #3b82f6; padding: 20px; border-radius: 0 8px 8px 0; font-family: 'Lato', sans-serif; max-width: 900px; margin: 20px auto;\">\n<h4 style=\"margin: 0 0 10px 0; color: #1d4ed8; font-family: 'Poppins', sans-serif; font-size: 18px;\"><i class=\"fa-solid fa-circle-check\"></i> El Sello de Calidad de los Guardianes</h4>\n<p style=\"margin: 0 0 8px 0; font-size: 14px; color: #1e3a8a; line-height: 1.5;\">Para que vuestra estación sea integrada en la app definitiva, revisad que cumple con esto:</p>\n<ul style=\"margin: 0; padding-left: 20px; font-size: 13px; color: #1e40af; line-height: 1.6;\">\n<li><strong>Inclusiva:</strong> El reto físico diseñado debe poder ser realizado por cualquier compañero de la clase, adaptando las normas si alguien lo necesita (pauta DUA).</li>\n<li><strong>Ecosostenible:</strong> La prueba no puede ensuciar las calles ni molestar a los vecinos de Lebrija.</li>\n<li><strong>Derechos de Autor:</strong> Si utilizáis imágenes históricas del monumento dentro de la app, debéis indicar de dónde las habéis sacado y que tengan licencia libre (Creative Commons).</li>\n</ul>\n</div></div></div>","textFeedbackInput":"Guía de Construcción: Los 3 Elementos de tu Estación","textFeedbackTextarea":"<p>La Pista de Localización (Incertidumbre): Una adivinanza o coordenadas que obliguen al equipo jugador a usar el mapa para descubrir a qué monumento de Lebrija deben dirigirse.<br />El Reto Cultural (Pregunta): Al llegar físicamente al lugar, la app desbloqueará una pregunta tipo test o de buscar un detalle en la fachada del monumento (fomentando la observación del entorno real).<br />El Desafío Físico (Acción Motriz): Una prueba de Educación Física que el equipo debe realizar allí mismo. Para superarla, tendrán que grabarse en vídeo o hacerse una foto grupal demostrando que la han completado (cumpliendo estrictamente el Código de Honor Digital).</p>\n<p><br /></p>\n<div style=\"background-color: #eff6ff; border-left: 6px solid #3b82f6; padding: 20px; border-radius: 0 8px 8px 0; font-family: 'Lato', sans-serif; max-width: 900px; margin: 20px auto;\">\n<h4 style=\"margin: 0 0 10px 0; color: #1d4ed8; font-family: 'Poppins', sans-serif; font-size: 18px;\"><i class=\"fa-solid fa-circle-check\"></i> El Sello de Calidad de los Guardianes</h4>\n<p style=\"margin: 0 0 8px 0; font-size: 14px; color: #1e3a8a; line-height: 1.5;\">Para que vuestra estación sea integrada en la app definitiva, revisad que cumple con esto:</p>\n<ul style=\"margin: 0; padding-left: 20px; font-size: 13px; color: #1e40af; line-height: 1.6;\">\n<li><strong>Inclusiva:</strong> El reto físico diseñado debe poder ser realizado por cualquier compañero de la clase, adaptando las normas si alguien lo necesita (pauta DUA).</li>\n<li><strong>Ecosostenible:</strong> La prueba no puede ensuciar las calles ni molestar a los vecinos de Lebrija.</li>\n<li><strong>Derechos de Autor:</strong> Si utilizáis imágenes históricas del monumento dentro de la app, debéis indicar de dónde las habéis sacado y que tengan licencia libre (Creative Commons).</li>\n</ul>\n</div>"}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-1779961586827-ri2o8sw13</odePageId>
+      <odeBlockId>block-1779968304400-sj70adpf0</odeBlockId>
+      <blockName>Caso práctico</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1779961586827-ri2o8sw13</odePageId>
+          <odeBlockId>block-1779968304400-sj70adpf0</odeBlockId>
+          <odeIdeviceId>idevice-1779968304395-opboeh2rz</odeIdeviceId>
+          <odeIdeviceTypeName>casestudy</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-casestudy-container">
+  
+        <div class="caseStudyContent">            
+            <div class="CSP-Info mb-3">
+                
+            <dl>
+                <div class="inline"><dt><span title="Duración">Duración</span></dt><dd>120 minutos (2 sesiones)</dd></div>
+                <div class="inline"><dt><span title="Agrupamiento">Agrupamiento</span></dt><dd>En grupos de 4</dd></div>
+            </dl>
+            </div>
+            <div class="CSP-History mb-3" >
+                <p>Vamos a por ello</p>
+            </div>
+            <div class="CSP-Activities mb-3">
+                
+                <div class="CSP-ActivityDiv ">
+                    <div class="CSP-Activity mb-3">
+                        <p>Subid aquí el enlace a vuestro Google Docs compartido donde el equipo está redactando el borrador del reto antes de pasarlo a la app Actionbound</p>
+                    </div>
+                    
+                    <div class="CSP-FeedbackText feedback js-feedback js-hidden" style="display: none;">
+                        
+                    </div>
+                </div>
+            
+            </div>
+        </div>
+    
+</div>
+]]></htmlView>
+          <jsonProperties><![CDATA[{"id":"idevice-1779968304395-opboeh2rz","typeGame":"Case study","history":"<p>Vamos a por ello</p>","textInfoDurationInput":"120 minutos (2 sesiones)","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"En grupos de 4","textInfoParticipantsTextInput":"Agrupamiento","activities":[{"activity":"<p>Subid aquí el enlace a vuestro Google Docs compartido donde el equipo está redactando el borrador del reto antes de pasarlo a la app Actionbound</p>","feedback":"","buttonCaption":"Mostrar retroalimentación"}]}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1779961597073-oi3m2xxom</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>🎯 ¿Cómo seremos evaluados? (Instrumentos: Rúbrica de rumbos y Diana visual)</pageName>
+  <odeNavStructureOrder>5</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>🎯 ¿Cómo seremos evaluados? (Instrumentos: Rúbrica de rumbos y Diana visual)</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1779961597073-oi3m2xxom</odePageId>
+      <odeBlockId>block-1779974002115-pzr26gpf3</odeBlockId>
+      <blockName>El Tablón de Logros de los Guardianes</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>0</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1779961597073-oi3m2xxom</odePageId>
+          <odeBlockId>block-1779974002115-pzr26gpf3</odeBlockId>
+          <odeIdeviceId>idevice-1779974002101-6egxq22n4</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>¡Atención, equipos! En esta expedición no buscamos una simple nota numérica. Lo verdaderamente importante es comprobar cómo mejoráis vuestras habilidades motrices, cómo superáis los imprevistos y cómo trabajáis de forma cooperativa y cívica en las calles de Lebrija.</p>
+<p>Para que sepáis exactamente en qué fijaros para alcanzar la excelencia, utilizaremos dos herramientas de evaluación muy especiales. ¡Estudiadlas en equipo!</p>
+<p><br /></p>
+<div style="font-family: 'Lato', sans-serif; max-width: 900px; margin: 20px auto; overflow-x: auto;">
+<table style="width: 100%; border-collapse: collapse; background-color: white; border-radius: 8px; overflow: hidden; box-shadow: 0 4px 10px rgba(0,0,0,0.05); border: 1px solid #e2e8f0;">
+<thead>
+<tr style="background-color: #2d5a27; color: white; text-align: left; font-family: 'Poppins', sans-serif; font-size: 14px;">
+<th style="padding: 12px 15px;">¿Qué miramos?</th>
+<th style="padding: 12px 15px;">🔍 Necesita Entrenar (1)</th>
+<th style="padding: 12px 15px;">🧗 En Camino (2)</th>
+<th style="padding: 12px 15px;">🏆 Avanzado (3)</th>
+<th style="padding: 12px 15px;">👑 Leyenda (4)</th>
+</tr>
+</thead>
+<tbody style="font-size: 13px; color: #334155; line-height: 1.4;">
+<tr style="border-bottom: 1px solid #e2e8f0;">
+<td style="padding: 12px 15px; font-weight: bold; background-color: #f8fafc; width: 20%;"><strong>Estrategia en Equipo</strong></td>
+<td style="padding: 12px 15px; color: #64748b;">Salimos corriendo sin hablar ni planificar. Nos movemos sin rumbo fijo.</td>
+<td style="padding: 12px 15px;">Tenemos un plan básico, pero nos desorganizamos en cuanto nos cuesta encontrar una pista.</td>
+<td style="padding: 12px 15px;">Repartimos los rumbos de pasos directos de forma coordinada antes de empezar a movernos.</td>
+<td style="padding: 12px 15px; background-color: #f0fdf4; font-weight: bold; color: #166534;">¡Organización perfecta! Optimizamos el tiempo y cada miembro sabe exactamente qué hacer.</td>
+</tr>
+<tr>
+<td style="padding: 12px 15px; font-weight: bold; background-color: #f8fafc;"><strong>Solución de Errores</strong></td>
+<td style="padding: 12px 15px; color: #64748b;">Si nos equivocamos de rumbo, nos enfadamos, discutimos o dejamos de buscar.</td>
+<td style="padding: 12px 15px;">Nos damos cuenta de que el rumbo está mal, pero necesitamos que el profe nos diga cómo corregirlo.</td>
+<td style="padding: 12px 15px;">Si fallamos en la cuenta de pasos, volvemos al inicio de forma autónoma y recalculamos el rumbo.</td>
+<td style="padding: 12px 15px; background-color: #f0fdf4; font-weight: bold; color: #166534;">Detectamos el más mínimo desvío al instante y reajustamos la estrategia con total fluidez.</td>
+</tr>
+</tbody>
+</table>
+<p>Al terminar el Gran Raid por Lebrija, vuestro equipo se reunirá en un "Consejo de Sabios". No os pondrá la nota el profesor; os evaluaréis vosotros mismos como grupo rellenando un formulario digital. Para conseguir que vuestra Diana llegue al borde exterior (la máxima puntuación, un 4), debéis cuidar estos 4 ejes esenciales:</p>
+<p>🛡️ Eje A: Adaptación Segura: ¿Cómo hemos reaccionado ante los imprevistos de las calles (obras, desvíos, pérdida de rumbo)? ¿Hemos tomado decisiones con calma y sin ponernos en peligro?<br />❤️ Eje B: Eficiencia Motriz: ¿Hemos mantenido un ritmo saludable de carrera continua aeróbica adaptado a la velocidad de todos los miembros del equipo? (¡Recordad que el equipo corre unido!).<br />🚶‍♂️ Eje C: Conciencia Vial: ¿Hemos respetado escrupulosamente los pasos de peatones, las aceras y la tranquilidad de los vecinos de Lebrija?<br />🌿 Eje D: Ecosostenibilidad: ¿Hemos cuidado los parques de nuestro pueblo (San Benito, el Castillo...) sin dejar ningún residuo y respetando las plantas y monumentos?</p>
+<p><br /></p>
+</div>
+<div style="background-color: #fefce8; border: 2px dashed #eab308; padding: 25px; border-radius: 12px; font-family: 'Lato', sans-serif; max-width: 900px; margin: 30px auto; text-align: center;"><span style="font-size: 40px;">📲</span>
+<h4 style="margin: 5px 0 10px 0; color: #854d0e; font-family: 'Poppins', sans-serif; font-size: 18px;">Formulario de Coevaluación Final</h4>
+<p style="margin: 0 20px 20px 20px; font-size: 14px; color: #713f12; line-height: 1.5;">Cuando vuestro/a docente os lo indique al finalizar el Raid, haced clic en el botón de abajo para rellenar los datos de vuestro equipo y dibujar vuestra propia Diana de Aprendizaje.</p>
+<a href="https://docs.google.com/forms/d/e/1FAIpQLSdfNZHmbMPw-IZXJanmgKZZEMAx9u_kaDAW42yZE2gZ7mtwSA/viewform?usp=dialog" target="_blank" style="display: inline-block; background-color: #eab308; color: #fff; font-family: 'Poppins', sans-serif; font-weight: bold; font-size: 15px; padding: 12px 30px; border-radius: 30px; text-decoration: none; box-shadow: 0 4px 6px rgba(0,0,0,0.1); transition: background 0.3s;" rel="noopener"> <i class="fa-solid fa-square-poll-vertical"></i> Enviar Respuestas del Equipo </a></div>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1779974002101-6egxq22n4","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>¡Atención, equipos! En esta expedición no buscamos una simple nota numérica. Lo verdaderamente importante es comprobar cómo mejoráis vuestras habilidades motrices, cómo superáis los imprevistos y cómo trabajáis de forma cooperativa y cívica en las calles de Lebrija.</p>\n<p>Para que sepáis exactamente en qué fijaros para alcanzar la excelencia, utilizaremos dos herramientas de evaluación muy especiales. ¡Estudiadlas en equipo!</p>\n<p><br /></p>\n<div style=\"font-family: 'Lato', sans-serif; max-width: 900px; margin: 20px auto; overflow-x: auto;\">\n<table style=\"width: 100%; border-collapse: collapse; background-color: white; border-radius: 8px; overflow: hidden; box-shadow: 0 4px 10px rgba(0,0,0,0.05); border: 1px solid #e2e8f0;\">\n<thead>\n<tr style=\"background-color: #2d5a27; color: white; text-align: left; font-family: 'Poppins', sans-serif; font-size: 14px;\">\n<th style=\"padding: 12px 15px;\">¿Qué miramos?</th>\n<th style=\"padding: 12px 15px;\">🔍 Necesita Entrenar (1)</th>\n<th style=\"padding: 12px 15px;\">🧗 En Camino (2)</th>\n<th style=\"padding: 12px 15px;\">🏆 Avanzado (3)</th>\n<th style=\"padding: 12px 15px;\">👑 Leyenda (4)</th>\n</tr>\n</thead>\n<tbody style=\"font-size: 13px; color: #334155; line-height: 1.4;\">\n<tr style=\"border-bottom: 1px solid #e2e8f0;\">\n<td style=\"padding: 12px 15px; font-weight: bold; background-color: #f8fafc; width: 20%;\"><strong>Estrategia en Equipo</strong></td>\n<td style=\"padding: 12px 15px; color: #64748b;\">Salimos corriendo sin hablar ni planificar. Nos movemos sin rumbo fijo.</td>\n<td style=\"padding: 12px 15px;\">Tenemos un plan básico, pero nos desorganizamos en cuanto nos cuesta encontrar una pista.</td>\n<td style=\"padding: 12px 15px;\">Repartimos los rumbos de pasos directos de forma coordinada antes de empezar a movernos.</td>\n<td style=\"padding: 12px 15px; background-color: #f0fdf4; font-weight: bold; color: #166534;\">¡Organización perfecta! Optimizamos el tiempo y cada miembro sabe exactamente qué hacer.</td>\n</tr>\n<tr>\n<td style=\"padding: 12px 15px; font-weight: bold; background-color: #f8fafc;\"><strong>Solución de Errores</strong></td>\n<td style=\"padding: 12px 15px; color: #64748b;\">Si nos equivocamos de rumbo, nos enfadamos, discutimos o dejamos de buscar.</td>\n<td style=\"padding: 12px 15px;\">Nos damos cuenta de que el rumbo está mal, pero necesitamos que el profe nos diga cómo corregirlo.</td>\n<td style=\"padding: 12px 15px;\">Si fallamos en la cuenta de pasos, volvemos al inicio de forma autónoma y recalculamos el rumbo.</td>\n<td style=\"padding: 12px 15px; background-color: #f0fdf4; font-weight: bold; color: #166534;\">Detectamos el más mínimo desvío al instante y reajustamos la estrategia con total fluidez.</td>\n</tr>\n</tbody>\n</table>\n<p>Al terminar el Gran Raid por Lebrija, vuestro equipo se reunirá en un \"Consejo de Sabios\". No os pondrá la nota el profesor; os evaluaréis vosotros mismos como grupo rellenando un formulario digital. Para conseguir que vuestra Diana llegue al borde exterior (la máxima puntuación, un 4), debéis cuidar estos 4 ejes esenciales:</p>\n<p>🛡️ Eje A: Adaptación Segura: ¿Cómo hemos reaccionado ante los imprevistos de las calles (obras, desvíos, pérdida de rumbo)? ¿Hemos tomado decisiones con calma y sin ponernos en peligro?<br />❤️ Eje B: Eficiencia Motriz: ¿Hemos mantenido un ritmo saludable de carrera continua aeróbica adaptado a la velocidad de todos los miembros del equipo? (¡Recordad que el equipo corre unido!).<br />🚶‍♂️ Eje C: Conciencia Vial: ¿Hemos respetado escrupulosamente los pasos de peatones, las aceras y la tranquilidad de los vecinos de Lebrija?<br />🌿 Eje D: Ecosostenibilidad: ¿Hemos cuidado los parques de nuestro pueblo (San Benito, el Castillo...) sin dejar ningún residuo y respetando las plantas y monumentos?</p>\n<p><br /></p>\n</div>\n<div style=\"background-color: #fefce8; border: 2px dashed #eab308; padding: 25px; border-radius: 12px; font-family: 'Lato', sans-serif; max-width: 900px; margin: 30px auto; text-align: center;\"><span style=\"font-size: 40px;\">📲</span>\n<h4 style=\"margin: 5px 0 10px 0; color: #854d0e; font-family: 'Poppins', sans-serif; font-size: 18px;\">Formulario de Coevaluación Final</h4>\n<p style=\"margin: 0 20px 20px 20px; font-size: 14px; color: #713f12; line-height: 1.5;\">Cuando vuestro/a docente os lo indique al finalizar el Raid, haced clic en el botón de abajo para rellenar los datos de vuestro equipo y dibujar vuestra propia Diana de Aprendizaje.</p>\n<a href=\"https://docs.google.com/forms/d/e/1FAIpQLSdfNZHmbMPw-IZXJanmgKZZEMAx9u_kaDAW42yZE2gZ7mtwSA/viewform?usp=dialog\" target=\"_blank\" style=\"display: inline-block; background-color: #eab308; color: #fff; font-family: 'Poppins', sans-serif; font-weight: bold; font-size: 15px; padding: 12px 30px; border-radius: 30px; text-decoration: none; box-shadow: 0 4px 6px rgba(0,0,0,0.1); transition: background 0.3s;\" rel=\"noopener\"> <i class=\"fa-solid fa-square-poll-vertical\"></i> Enviar Respuestas del Equipo </a></div>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-1779961597073-oi3m2xxom</odePageId>
+      <odeBlockId>block-1779974701613-pwdzohd9o</odeBlockId>
+      <blockName>Rúbrica criterial de evaluación</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1779961597073-oi3m2xxom</odePageId>
+          <odeBlockId>block-1779974701613-pwdzohd9o</odeBlockId>
+          <odeIdeviceId>idevice-1779974701603-2e7mn1wv6</odeIdeviceId>
+          <odeIdeviceTypeName>rubric</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="rubric-IDevice"><div class="exe-rubrics-instructions gameQP-instructions"><p>Completa la siguiente rúbrica</p></div><div class="rubric"><div class="exe-rubrics-DataGame js-hidden">%7B%22typeGame%22%3A%22Rubric%22%2C%22version%22%3A2%2C%22id%22%3A%22idevice-1779974701603-2e7mn1wv6%22%2C%22table%22%3A%7B%22title%22%3A%22R%FAbrica%20de%20indicadores%22%2C%22categories%22%3A%5B%22Eficiencia%20y%20Seguridad%20Motriz%22%2C%22Perspectiva%20Ecosostenible%20y%20Comunitaria%22%5D%2C%22scores%22%3A%5B%22Nivel%204%3A%20Sobresaliente%20%289-10%29%22%2C%22Nivel%203%3A%20Notable%20%287-8%29%22%2C%22Nivel%202%3A%20Suficiente/Bien%20%285-6%29%22%2C%22Nivel%201%3A%20Insuficiente%20%281-4%29%22%5D%2C%22descriptions%22%3A%5B%5B%7B%22weight%22%3A%222.5%22%2C%22text%22%3A%22Resuelve%20con%20m%E1xima%20eficiencia%2C%20velocidad%20y%20seguridad%20cualquier%20imprevisto%20cartogr%E1fico%20o%20vial%20en%20el%20medio%20urbano%2C%20liderando%20al%20equipo%20de%20forma%20responsable%20y%20aut%F3noma.%22%7D%2C%7B%22weight%22%3A%221.75%22%2C%22text%22%3A%22Se%20orienta%20en%20entornos%20urbanos%20sencillos%2C%20pero%20reduce%20dr%E1sticamente%20la%20eficiencia%20motriz%20ante%20imprevistos%20%28obras%2C%20p%E9rdidas%20de%20rumbo%29%2C%20requiriendo%20supervisi%F3n%20continua%20del%20docente.%22%7D%2C%7B%22weight%22%3A%221.50%22%2C%22text%22%3A%22Se%20orienta%20en%20entornos%20urbanos%20sencillos%2C%20pero%20reduce%20dr%E1sticamente%20la%20eficiencia%20motriz%20ante%20imprevistos%20%28obras%2C%20p%E9rdidas%20de%20rumbo%29%2C%20requiriendo%20supervisi%F3n%20continua%20del%20docente.%22%7D%2C%7B%22weight%22%3A%221.25%22%2C%22text%22%3A%22Muestra%20graves%20dificultades%20para%20orientarse.%20Adopta%20conductas%20de%20riesgo%20vial%20o%20f%EDsico%20en%20la%20calle%20que%20comprometen%20su%20seguridad%20o%20la%20del%20grupo.%22%7D%5D%2C%5B%7B%22weight%22%3A%222.5%22%2C%22text%22%3A%22Promueve%20activamente%20el%20cuidado%20del%20patrimonio%20en%20su%20equipo%20%28filosof%EDa%20huella%20cero%29%20y%20valora%20de%20forma%20cr%EDtica%20el%20espacio%20p%FAblico%20como%20un%20entorno%20de%20salud%20comunitaria.%22%7D%2C%7B%22weight%22%3A%221.75%22%2C%22text%22%3A%22Act%FAa%20con%20un%20respeto%20riguroso%20hacia%20el%20patrimonio%20hist%F3rico%20y%20los%20ciudadanos%20de%20Lebrija.%20Recoge%20sus%20propios%20residuos%20y%20mantiene%20una%20conducta%20c%EDvica%20ejemplar.%22%7D%2C%7B%22weight%22%3A%221.50%22%2C%22text%22%3A%22Cumple%20de%20forma%20pasiva%20con%20las%20normas%20de%20limpieza%20del%20entorno%2C%20pero%20no%20muestra%20una%20conciencia%20activa%20sobre%20el%20valor%20cultural%20de%20los%20monumentos%20o%20la%20preservaci%F3n%20ecosostenible.%22%7D%2C%7B%22weight%22%3A%221.25%22%2C%22text%22%3A%22Muestra%20desinter%E9s%20por%20el%20entorno%20urbano%20de%20Lebrija%2C%20da%F1ando%20mobiliario%2C%20plantas%20o%20dejando%20residuos%20pl%E1sticos%20durante%20la%20pr%E1ctica%20de%20la%20actividad%20f%EDsica.%22%7D%5D%5D%7D%2C%22title%22%3A%22R%FAbrica%20de%20indicadores%22%2C%22categories%22%3A%5B%22Eficiencia%20y%20Seguridad%20Motriz%22%2C%22Perspectiva%20Ecosostenible%20y%20Comunitaria%22%5D%2C%22scores%22%3A%5B%22Nivel%204%3A%20Sobresaliente%20%289-10%29%22%2C%22Nivel%203%3A%20Notable%20%287-8%29%22%2C%22Nivel%202%3A%20Suficiente/Bien%20%285-6%29%22%2C%22Nivel%201%3A%20Insuficiente%20%281-4%29%22%5D%2C%22descriptions%22%3A%5B%5B%7B%22weight%22%3A%222.5%22%2C%22text%22%3A%22Resuelve%20con%20m%E1xima%20eficiencia%2C%20velocidad%20y%20seguridad%20cualquier%20imprevisto%20cartogr%E1fico%20o%20vial%20en%20el%20medio%20urbano%2C%20liderando%20al%20equipo%20de%20forma%20responsable%20y%20aut%F3noma.%22%7D%2C%7B%22weight%22%3A%221.75%22%2C%22text%22%3A%22Se%20orienta%20en%20entornos%20urbanos%20sencillos%2C%20pero%20reduce%20dr%E1sticamente%20la%20eficiencia%20motriz%20ante%20imprevistos%20%28obras%2C%20p%E9rdidas%20de%20rumbo%29%2C%20requiriendo%20supervisi%F3n%20continua%20del%20docente.%22%7D%2C%7B%22weight%22%3A%221.50%22%2C%22text%22%3A%22Se%20orienta%20en%20entornos%20urbanos%20sencillos%2C%20pero%20reduce%20dr%E1sticamente%20la%20eficiencia%20motriz%20ante%20imprevistos%20%28obras%2C%20p%E9rdidas%20de%20rumbo%29%2C%20requiriendo%20supervisi%F3n%20continua%20del%20docente.%22%7D%2C%7B%22weight%22%3A%221.25%22%2C%22text%22%3A%22Muestra%20graves%20dificultades%20para%20orientarse.%20Adopta%20conductas%20de%20riesgo%20vial%20o%20f%EDsico%20en%20la%20calle%20que%20comprometen%20su%20seguridad%20o%20la%20del%20grupo.%22%7D%5D%2C%5B%7B%22weight%22%3A%222.5%22%2C%22text%22%3A%22Promueve%20activamente%20el%20cuidado%20del%20patrimonio%20en%20su%20equipo%20%28filosof%EDa%20huella%20cero%29%20y%20valora%20de%20forma%20cr%EDtica%20el%20espacio%20p%FAblico%20como%20un%20entorno%20de%20salud%20comunitaria.%22%7D%2C%7B%22weight%22%3A%221.75%22%2C%22text%22%3A%22Act%FAa%20con%20un%20respeto%20riguroso%20hacia%20el%20patrimonio%20hist%F3rico%20y%20los%20ciudadanos%20de%20Lebrija.%20Recoge%20sus%20propios%20residuos%20y%20mantiene%20una%20conducta%20c%EDvica%20ejemplar.%22%7D%2C%7B%22weight%22%3A%221.50%22%2C%22text%22%3A%22Cumple%20de%20forma%20pasiva%20con%20las%20normas%20de%20limpieza%20del%20entorno%2C%20pero%20no%20muestra%20una%20conciencia%20activa%20sobre%20el%20valor%20cultural%20de%20los%20monumentos%20o%20la%20preservaci%F3n%20ecosostenible.%22%7D%2C%7B%22weight%22%3A%221.25%22%2C%22text%22%3A%22Muestra%20desinter%E9s%20por%20el%20entorno%20urbano%20de%20Lebrija%2C%20da%F1ando%20mobiliario%2C%20plantas%20o%20dejando%20residuos%20pl%E1sticos%20durante%20la%20pr%E1ctica%20de%20la%20actividad%20f%EDsica.%22%7D%5D%5D%2C%22instructions%22%3A%22%3Cp%3ECompleta%20la%20siguiente%20r%FAbrica%3C/p%3E%22%2C%22visible-info%22%3Atrue%2C%22author%22%3A%22Juan%20Jos%E9%20Garc%EDa%20Ferrete%22%2C%22license%22%3A%22CC-BY%22%2C%22i18n%22%3A%7B%22rubric%22%3A%22R%FAbrica%22%2C%22activity%22%3A%22Actividad%22%2C%22name%22%3A%22Nombre%22%2C%22date%22%3A%22Fecha%22%2C%22score%22%3A%22Puntuaci%F3n%22%2C%22notes%22%3A%22Notas%22%2C%22download%22%3A%22Descargar%22%2C%22msgDelete%22%3A%22%BFSeguro%20que%20desea%20borrar%20todos%20los%20campos%20del%20formulario%3F%22%2C%22reset%22%3A%22Reiniciar%22%2C%22print%22%3A%22Imprimir%22%2C%22apply%22%3A%22Aplicar%22%2C%22newWindow%22%3A%22Ventana%20nueva%22%2C%22msgEndGameScore%22%3A%22Completa%20la%20r%FAbrica%20antes%20de%20guardar%20tu%20puntuaci%F3n.%22%2C%22msgScoreScorm%22%3A%22La%20puntuaci%F3n%20no%20se%20puede%20guardar%20porque%20esta%20p%E1gina%20no%20forma%20parte%20%20de%20un%20paquete%20SCORM.%22%2C%22msgOnlySaveScore%22%3A%22%A1Solo%20puede%20guardar%20la%20puntuaci%F3n%20una%20vez%21%22%2C%22msgYouScore%22%3A%22Su%20puntuaci%F3n%22%2C%22msgOnlySaveAuto%22%3A%22Tu%20puntuaci%F3n%20se%20guardar%E1%20despu%E9s%20de%20cada%20cambio.%20Solo%20puedes%20completarla%20una%20vez.%22%2C%22msgSaveAuto%22%3A%22Tu%20puntuaci%F3n%20se%20guardar%E1%20autom%E1ticamente%20despu%E9s%20de%20cada%20cambio.%22%2C%22msgSeveralScore%22%3A%22Puede%20guardar%20la%20puntuaci%F3n%20tantas%20veces%20como%20quiera%22%2C%22msgYouLastScore%22%3A%22La%20%FAltima%20puntuaci%F3n%20guardada%20es%22%2C%22msgActityComply%22%3A%22Ya%20ha%20realizado%20esta%20actividad.%22%2C%22msgPlaySeveralTimes%22%3A%22Puede%20realizar%20esta%20actividad%20cuantas%20veces%20quiera%22%2C%22msgScore%22%3A%22Puntuaci%F3n%22%2C%22msgWeight%22%3A%22Peso%22%7D%2C%22isScorm%22%3A0%2C%22textButtonScorm%22%3A%22Guardar%20la%20puntuaci%F3n%22%2C%22repeatActivity%22%3Atrue%2C%22weighted%22%3A100%7D</div><p class="exe-rubrics-authorship"><span class="author">Juan José García Ferrete</span>. <span class="title"><em>Rúbrica de indicadores</em></span> <span class="license">(<a href="https://creativecommons.org/licenses/" rel="license nofollow noopener" target="_blank" title="Creative Commons CC-BY">CC BY</a>)</span></p><ul class="exe-rubrics-strings"><li class="rubric">Rúbrica</li><li class="activity">Actividad</li><li class="name">Nombre</li><li class="date">Fecha</li><li class="score">Puntuación</li><li class="notes">Notas</li><li class="download">Descargar</li><li class="msgDelete">¿Seguro que desea borrar todos los campos del formulario?</li><li class="reset">Reiniciar</li><li class="print">Imprimir</li><li class="apply">Aplicar</li><li class="newWindow">Ventana nueva</li><li class="msgEndGameScore">Completa la rúbrica antes de guardar tu puntuación.</li><li class="msgScoreScorm">La puntuación no se puede guardar porque esta página no forma parte  de un paquete SCORM.</li><li class="msgOnlySaveScore">¡Solo puede guardar la puntuación una vez!</li><li class="msgYouScore">Su puntuación</li><li class="msgOnlySaveAuto">Tu puntuación se guardará después de cada cambio. Solo puedes completarla una vez.</li><li class="msgSaveAuto">Tu puntuación se guardará automáticamente después de cada cambio.</li><li class="msgSeveralScore">Puede guardar la puntuación tantas veces como quiera</li><li class="msgYouLastScore">La última puntuación guardada es</li><li class="msgActityComply">Ya ha realizado esta actividad.</li><li class="msgPlaySeveralTimes">Puede realizar esta actividad cuantas veces quiera</li><li class="msgScore">Puntuación</li><li class="msgWeight">Peso</li></ul></div><div class="exe-rubrics-richtext-data sr-av"><span class="exe-rubrics-instructions-data">%3Cp%3ECompleta%20la%20siguiente%20r%FAbrica%3C/p%3E</span><span class="exe-rubrics-text-after-data"></span></div></div>]]></htmlView>
+          <jsonProperties></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+        <odeComponent>
+          <odePageId>page-1779961597073-oi3m2xxom</odePageId>
+          <odeBlockId>block-1779974701613-pwdzohd9o</odeBlockId>
+          <odeIdeviceId>idevice-1779975249050-7znf84uh7</odeIdeviceId>
+          <odeIdeviceTypeName>rubric</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="rubric-IDevice"><div class="exe-rubrics-instructions gameQP-instructions"><p>Completa la siguiente rúbrica</p></div><div class="rubric"><div class="exe-rubrics-DataGame js-hidden">%7B%22typeGame%22%3A%22Rubric%22%2C%22version%22%3A2%2C%22id%22%3A%22idevice-1779975249050-7znf84uh7%22%2C%22table%22%3A%7B%22title%22%3A%22R%FAbrica%20de%20indicadores%20ActionBound%22%2C%22categories%22%3A%5B%22Planificaci%F3n%20y%20Secuenciaci%F3n%22%2C%22Calidad%20del%20Producto%20Final%22%5D%2C%22scores%22%3A%5B%22Nivel%204%3A%20Sobresaliente%20%289-10%29%22%2C%22Nivel%203%3A%20Notable%20%287-8%29%22%2C%22Nivel%202%3A%20Suficiente/Bien%20%285-6%29%22%2C%22Nivel%201%3A%20Insuficiente%20%281-4%29%22%5D%2C%22descriptions%22%3A%5B%5B%7B%22weight%22%3A%222.5%22%2C%22text%22%3A%22Secuencia%20y%20temporiza%20con%20maestr%EDa%20el%20proyecto%20motor.%20Anticipa%20posibles%20problemas%20t%E9cnicos%2C%20introduce%20variaciones%20creativas%20con%20agilidad%20y%20eval%FAa%20cr%EDticamente%20los%20desajustes%20del%20proceso.%22%7D%2C%7B%22weight%22%3A%221.75%22%2C%22text%22%3A%22Define%20metas%20correctas%20y%20secuencia%20con%20autonom%EDa%20el%20dise%F1o%20del%20reto.%20Introduce%20cambios%20y%20mejoras%20precisas%20durante%20la%20programaci%F3n%20digital%20tras%20recibir%20el%20feedback%20intermedio.%22%7D%2C%7B%22weight%22%3A%221.50%22%2C%22text%22%3A%22Establece%20metas%20colectivas%20b%E1sicas.%20Secuencia%20las%20tareas%20con%20ayuda%20directa%20del%20docente%2C%20pero%20le%20cuesta%20introducir%20cambios%20o%20mejoras%20cuando%20se%20detectan%20fallos%20t%E9cnicos%20o%20de%20dise%F1o.%22%7D%2C%7B%22weight%22%3A%221.25%22%2C%22text%22%3A%22Trabaja%20sin%20metas%20claras.%20No%20respeta%20la%20secuencia%20de%20las%20misiones%20y%20es%20incapaz%20de%20corregir%20errores%20de%20dise%F1o%20o%20programaci%F3n%20en%20el%20Google%20Docs%20o%20en%20la%20plataforma%20Actionbound.%22%7D%5D%2C%5B%7B%22weight%22%3A%222.5%22%2C%22text%22%3A%22Crea%20un%20reto%20gamificado%20sobresaliente%20de%20alto%20valor%20pedag%F3gico%2C%20inclusivo%20y%20motivador%2C%20demostrando%20una%20excelente%20asimilaci%F3n%20y%20ejecuci%F3n%20de%20los%20roles%20cooperativos%20asumidos.%22%7D%2C%7B%22weight%22%3A%221.75%22%2C%22text%22%3A%22Genera%20una%20producci%F3n%20motriz%20digital%20de%20calidad%2C%20atractiva%2C%20totalmente%20funcional%20en%20la%20aplicaci%F3n%20y%20adaptada%20a%20la%20diversidad%20de%20todos%20los%20compa%F1eros%22%7D%2C%7B%22weight%22%3A%221.50%22%2C%22text%22%3A%22El%20producto%20final%20cumple%20los%20requisitos%20m%EDnimos%20exigidos%20%28incluye%20pista%2C%20pregunta%20y%20reto%20motriz%29%2C%20pero%20resulta%20poco%20motivador%20o%20excluyente%20para%20alg%FAn%20miembro%20de%20la%20clase.%22%7D%2C%7B%22weight%22%3A%221.25%22%2C%22text%22%3A%22El%20reto%20digital%20creado%20para%20la%20app%20carece%20de%20calidad%20visual%20o%20pedag%F3gica%2C%20no%20funciona%20t%E9cnicamente%20en%20el%20dispositivo%20o%20no%20respeta%20los%20roles%20cooperativos%20asignados%20en%20el%20grupo.%22%7D%5D%5D%7D%2C%22title%22%3A%22R%FAbrica%20de%20indicadores%20ActionBound%22%2C%22categories%22%3A%5B%22Planificaci%F3n%20y%20Secuenciaci%F3n%22%2C%22Calidad%20del%20Producto%20Final%22%5D%2C%22scores%22%3A%5B%22Nivel%204%3A%20Sobresaliente%20%289-10%29%22%2C%22Nivel%203%3A%20Notable%20%287-8%29%22%2C%22Nivel%202%3A%20Suficiente/Bien%20%285-6%29%22%2C%22Nivel%201%3A%20Insuficiente%20%281-4%29%22%5D%2C%22descriptions%22%3A%5B%5B%7B%22weight%22%3A%222.5%22%2C%22text%22%3A%22Secuencia%20y%20temporiza%20con%20maestr%EDa%20el%20proyecto%20motor.%20Anticipa%20posibles%20problemas%20t%E9cnicos%2C%20introduce%20variaciones%20creativas%20con%20agilidad%20y%20eval%FAa%20cr%EDticamente%20los%20desajustes%20del%20proceso.%22%7D%2C%7B%22weight%22%3A%221.75%22%2C%22text%22%3A%22Define%20metas%20correctas%20y%20secuencia%20con%20autonom%EDa%20el%20dise%F1o%20del%20reto.%20Introduce%20cambios%20y%20mejoras%20precisas%20durante%20la%20programaci%F3n%20digital%20tras%20recibir%20el%20feedback%20intermedio.%22%7D%2C%7B%22weight%22%3A%221.50%22%2C%22text%22%3A%22Establece%20metas%20colectivas%20b%E1sicas.%20Secuencia%20las%20tareas%20con%20ayuda%20directa%20del%20docente%2C%20pero%20le%20cuesta%20introducir%20cambios%20o%20mejoras%20cuando%20se%20detectan%20fallos%20t%E9cnicos%20o%20de%20dise%F1o.%22%7D%2C%7B%22weight%22%3A%221.25%22%2C%22text%22%3A%22Trabaja%20sin%20metas%20claras.%20No%20respeta%20la%20secuencia%20de%20las%20misiones%20y%20es%20incapaz%20de%20corregir%20errores%20de%20dise%F1o%20o%20programaci%F3n%20en%20el%20Google%20Docs%20o%20en%20la%20plataforma%20Actionbound.%22%7D%5D%2C%5B%7B%22weight%22%3A%222.5%22%2C%22text%22%3A%22Crea%20un%20reto%20gamificado%20sobresaliente%20de%20alto%20valor%20pedag%F3gico%2C%20inclusivo%20y%20motivador%2C%20demostrando%20una%20excelente%20asimilaci%F3n%20y%20ejecuci%F3n%20de%20los%20roles%20cooperativos%20asumidos.%22%7D%2C%7B%22weight%22%3A%221.75%22%2C%22text%22%3A%22Genera%20una%20producci%F3n%20motriz%20digital%20de%20calidad%2C%20atractiva%2C%20totalmente%20funcional%20en%20la%20aplicaci%F3n%20y%20adaptada%20a%20la%20diversidad%20de%20todos%20los%20compa%F1eros%22%7D%2C%7B%22weight%22%3A%221.50%22%2C%22text%22%3A%22El%20producto%20final%20cumple%20los%20requisitos%20m%EDnimos%20exigidos%20%28incluye%20pista%2C%20pregunta%20y%20reto%20motriz%29%2C%20pero%20resulta%20poco%20motivador%20o%20excluyente%20para%20alg%FAn%20miembro%20de%20la%20clase.%22%7D%2C%7B%22weight%22%3A%221.25%22%2C%22text%22%3A%22El%20reto%20digital%20creado%20para%20la%20app%20carece%20de%20calidad%20visual%20o%20pedag%F3gica%2C%20no%20funciona%20t%E9cnicamente%20en%20el%20dispositivo%20o%20no%20respeta%20los%20roles%20cooperativos%20asignados%20en%20el%20grupo.%22%7D%5D%5D%2C%22instructions%22%3A%22%3Cp%3ECompleta%20la%20siguiente%20r%FAbrica%3C/p%3E%22%2C%22visible-info%22%3Atrue%2C%22author%22%3A%22Juan%20Jos%E9%20Garc%EDa%20Ferrete%22%2C%22license%22%3A%22CC-BY%22%2C%22i18n%22%3A%7B%22rubric%22%3A%22R%FAbrica%22%2C%22activity%22%3A%22Actividad%22%2C%22name%22%3A%22Nombre%22%2C%22date%22%3A%22Fecha%22%2C%22score%22%3A%22Puntuaci%F3n%22%2C%22notes%22%3A%22Notas%22%2C%22download%22%3A%22Descargar%22%2C%22msgDelete%22%3A%22%BFSeguro%20que%20desea%20borrar%20todos%20los%20campos%20del%20formulario%3F%22%2C%22reset%22%3A%22Reiniciar%22%2C%22print%22%3A%22Imprimir%22%2C%22apply%22%3A%22Aplicar%22%2C%22newWindow%22%3A%22Ventana%20nueva%22%2C%22msgEndGameScore%22%3A%22Completa%20la%20r%FAbrica%20antes%20de%20guardar%20tu%20puntuaci%F3n.%22%2C%22msgScoreScorm%22%3A%22La%20puntuaci%F3n%20no%20se%20puede%20guardar%20porque%20esta%20p%E1gina%20no%20forma%20parte%20%20de%20un%20paquete%20SCORM.%22%2C%22msgOnlySaveScore%22%3A%22%A1Solo%20puede%20guardar%20la%20puntuaci%F3n%20una%20vez%21%22%2C%22msgYouScore%22%3A%22Su%20puntuaci%F3n%22%2C%22msgOnlySaveAuto%22%3A%22Tu%20puntuaci%F3n%20se%20guardar%E1%20despu%E9s%20de%20cada%20cambio.%20Solo%20puedes%20completarla%20una%20vez.%22%2C%22msgSaveAuto%22%3A%22Tu%20puntuaci%F3n%20se%20guardar%E1%20autom%E1ticamente%20despu%E9s%20de%20cada%20cambio.%22%2C%22msgSeveralScore%22%3A%22Puede%20guardar%20la%20puntuaci%F3n%20tantas%20veces%20como%20quiera%22%2C%22msgYouLastScore%22%3A%22La%20%FAltima%20puntuaci%F3n%20guardada%20es%22%2C%22msgActityComply%22%3A%22Ya%20ha%20realizado%20esta%20actividad.%22%2C%22msgPlaySeveralTimes%22%3A%22Puede%20realizar%20esta%20actividad%20cuantas%20veces%20quiera%22%2C%22msgScore%22%3A%22Puntuaci%F3n%22%2C%22msgWeight%22%3A%22Peso%22%7D%2C%22isScorm%22%3A0%2C%22textButtonScorm%22%3A%22Guardar%20la%20puntuaci%F3n%22%2C%22repeatActivity%22%3Atrue%2C%22weighted%22%3A100%7D</div><p class="exe-rubrics-authorship"><span class="author">Juan José García Ferrete</span>. <span class="title"><em>Rúbrica de indicadores ActionBound</em></span> <span class="license">(<a href="https://creativecommons.org/licenses/" rel="license nofollow noopener" target="_blank" title="Creative Commons CC-BY">CC BY</a>)</span></p><ul class="exe-rubrics-strings"><li class="rubric">Rúbrica</li><li class="activity">Actividad</li><li class="name">Nombre</li><li class="date">Fecha</li><li class="score">Puntuación</li><li class="notes">Notas</li><li class="download">Descargar</li><li class="msgDelete">¿Seguro que desea borrar todos los campos del formulario?</li><li class="reset">Reiniciar</li><li class="print">Imprimir</li><li class="apply">Aplicar</li><li class="newWindow">Ventana nueva</li><li class="msgEndGameScore">Completa la rúbrica antes de guardar tu puntuación.</li><li class="msgScoreScorm">La puntuación no se puede guardar porque esta página no forma parte  de un paquete SCORM.</li><li class="msgOnlySaveScore">¡Solo puede guardar la puntuación una vez!</li><li class="msgYouScore">Su puntuación</li><li class="msgOnlySaveAuto">Tu puntuación se guardará después de cada cambio. Solo puedes completarla una vez.</li><li class="msgSaveAuto">Tu puntuación se guardará automáticamente después de cada cambio.</li><li class="msgSeveralScore">Puede guardar la puntuación tantas veces como quiera</li><li class="msgYouLastScore">La última puntuación guardada es</li><li class="msgActityComply">Ya ha realizado esta actividad.</li><li class="msgPlaySeveralTimes">Puede realizar esta actividad cuantas veces quiera</li><li class="msgScore">Puntuación</li><li class="msgWeight">Peso</li></ul></div><div class="exe-rubrics-richtext-data sr-av"><span class="exe-rubrics-instructions-data">%3Cp%3ECompleta%20la%20siguiente%20r%FAbrica%3C/p%3E</span><span class="exe-rubrics-text-after-data"></span></div></div>]]></htmlView>
+          <jsonProperties></jsonProperties>
+          <odeComponentsOrder>1</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1779961616931-c7adij839</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>📚 Guía Didáctica (Tabla curricular de tareas y criterios)</pageName>
+  <odeNavStructureOrder>6</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>📚 Guía Didáctica (Tabla curricular de tareas y criterios)</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1779961616931-c7adij839</odePageId>
+      <odeBlockId>block-1779976862609-nu5bs7mc1</odeBlockId>
+      <blockName>Orientaciones Metodológicas y Marco Curricular (Para el Profesorado)</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1779961616931-c7adij839</odePageId>
+          <odeBlockId>block-1779976862609-nu5bs7mc1</odeBlockId>
+          <odeIdeviceId>idevice-1779976862581-v2a8qqcmx</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Esta sección contiene la información técnica e institucional necesaria para que cualquier docente de Educación Física pueda replicar, adaptar o aplicar esta Situación de Aprendizaje ("Guardianes del Patrimonio: El Mapa Perdido") en su aula de Tercer Ciclo de Primaria.</p>
+<p><strong>1. Conexión Curricular Oficial (Andalucía - LOMLOE)</strong><br /><strong>Etapa / Nivel:</strong> Tercer Ciclo de Educación Primaria (5º o 6º de Educación Primaria).<br /><strong>Área:</strong> Educación Física.<br /><strong>Temporalización:</strong> 4 semanas (8 sesiones de 60 minutos o equivalentes).<br /><strong>Vinculación de Criterios y Tareas:</strong></p>
+<p>CE.EF.2.1.b (Proyectos Motores): Se trabaja y evalúa principalmente durante el diseño cooperativo de las estaciones en el aula de informática, la asignación de roles y la autoevaluación final (Misiones 4, 5 y 6).<br />CE.EF.5.1.b (Medio Urbano y Sostenibilidad): Se despliega en las sesiones de entrenamiento en el patio y, de forma directa, en el Raid de orientación real por el casco histórico de Lebrija (Misiones 2, 3 y 5).</p>
+<h3><br />2. Tabla de Secuenciación Didáctica Completa</h3>
+<h3 title=""><a href="https://docs.google.com/document/d/1TxgcekXrHzy7DOEITNz9iprfb9dlPPyA4MIT6C4oc0Y/edit?usp=sharing">Mapa de secuencia didáctica y curricular</a></h3>
+<h3 title=""><br /><br />3. Orientaciones Metodológicas y Pautas DUA<br /></h3>
+<p>Modelo Pedagógico Principal: Aprendizaje Cooperativo (mediante la asignación de roles individuales obligatorios: Cartógrafo, Historiador, Preparador Físico y Tecnológico) y Aprendizaje Basado en Juegos / Gamificación.<br />Aplicación del Principio 1 del DUA (Múltiples formas de representación): La información clave de la aventura se ofrece en texto escrito, apoyada por una infografía visual del itinerario, cajas de colores para destacar normas y un archivo de audio locutado para asegurar el acceso a alumnos con dificultades de lectura.<br />Aplicación del Principio 2 del DUA (Múltiples formas de acción y expresión): Los alumnos demuestran lo aprendido de distintas formas: físicamente corriendo y orientándose, digitalmente programando la app, y de forma escrita o visual mediante su cuaderno de bitácora compartido en la nube.<br />Atención a la Diversidad: Las distancias del Raid y la intensidad de los retos motrices diseñados por el "Preparador Físico" deben ser flexibles, permitiendo adaptaciones de tiempo o reglas para garantizar la inclusión plena de cualquier alumno con necesidades específicas de apoyo educativo (NEAE).<br /></p>
+<h3>4. Plan de Contingencia Técnico y Ambiental<br /></h3>
+<p>Al ser una SdA que depende estrechamente de dispositivos tecnológicos y de salidas al medio urbano, el docente debe contemplar los siguientes escenarios:</p>
+<p>Fallo de Cobertura o Datos en la Calle: El alumnado debe llevar descargada previamente la app Actionbound y el juego concreto en Modo Offline utilizando la red Wi-Fi del centro. Las respuestas y coordenadas se guardan localmente en el dispositivo y se sincronizan automáticamente al regresar al colegio.<br />Fallo de Batería del Dispositivo: Cada equipo lleva un "Kit Analógico de Emergencia" compuesto por el mapa impreso en papel de la zona, una brújula física y una ficha de registro en papel para poder continuar el Raid de forma tradicional si la pantalla se apaga.<br />Inclemencias Climáticas (Lluvia o Calor Extremo): En caso de no poder realizar la salida por el entorno urbano de Lebrija, la Misión 5 se adaptará adaptando el mapa al espacio cubierto del pabellón polideportivo del centro, transformando los retos en enigmas sobre la geografía o historia local sin salir del recinto.<br /></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1779976862581-v2a8qqcmx","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Esta sección contiene la información técnica e institucional necesaria para que cualquier docente de Educación Física pueda replicar, adaptar o aplicar esta Situación de Aprendizaje (\"Guardianes del Patrimonio: El Mapa Perdido\") en su aula de Tercer Ciclo de Primaria.</p>\n<p><strong>1. Conexión Curricular Oficial (Andalucía - LOMLOE)</strong><br /><strong>Etapa / Nivel:</strong> Tercer Ciclo de Educación Primaria (5º o 6º de Educación Primaria).<br /><strong>Área:</strong> Educación Física.<br /><strong>Temporalización:</strong> 4 semanas (8 sesiones de 60 minutos o equivalentes).<br /><strong>Vinculación de Criterios y Tareas:</strong></p>\n<p>CE.EF.2.1.b (Proyectos Motores): Se trabaja y evalúa principalmente durante el diseño cooperativo de las estaciones en el aula de informática, la asignación de roles y la autoevaluación final (Misiones 4, 5 y 6).<br />CE.EF.5.1.b (Medio Urbano y Sostenibilidad): Se despliega en las sesiones de entrenamiento en el patio y, de forma directa, en el Raid de orientación real por el casco histórico de Lebrija (Misiones 2, 3 y 5).</p>\n<h3><br />2. Tabla de Secuenciación Didáctica Completa</h3>\n<h3 title=\"\"><a href=\"https://docs.google.com/document/d/1TxgcekXrHzy7DOEITNz9iprfb9dlPPyA4MIT6C4oc0Y/edit?usp=sharing\">Mapa de secuencia didáctica y curricular</a></h3>\n<h3 title=\"\"><br /><br />3. Orientaciones Metodológicas y Pautas DUA<br /></h3>\n<p>Modelo Pedagógico Principal: Aprendizaje Cooperativo (mediante la asignación de roles individuales obligatorios: Cartógrafo, Historiador, Preparador Físico y Tecnológico) y Aprendizaje Basado en Juegos / Gamificación.<br />Aplicación del Principio 1 del DUA (Múltiples formas de representación): La información clave de la aventura se ofrece en texto escrito, apoyada por una infografía visual del itinerario, cajas de colores para destacar normas y un archivo de audio locutado para asegurar el acceso a alumnos con dificultades de lectura.<br />Aplicación del Principio 2 del DUA (Múltiples formas de acción y expresión): Los alumnos demuestran lo aprendido de distintas formas: físicamente corriendo y orientándose, digitalmente programando la app, y de forma escrita o visual mediante su cuaderno de bitácora compartido en la nube.<br />Atención a la Diversidad: Las distancias del Raid y la intensidad de los retos motrices diseñados por el \"Preparador Físico\" deben ser flexibles, permitiendo adaptaciones de tiempo o reglas para garantizar la inclusión plena de cualquier alumno con necesidades específicas de apoyo educativo (NEAE).<br /></p>\n<h3>4. Plan de Contingencia Técnico y Ambiental<br /></h3>\n<p>Al ser una SdA que depende estrechamente de dispositivos tecnológicos y de salidas al medio urbano, el docente debe contemplar los siguientes escenarios:</p>\n<p>Fallo de Cobertura o Datos en la Calle: El alumnado debe llevar descargada previamente la app Actionbound y el juego concreto en Modo Offline utilizando la red Wi-Fi del centro. Las respuestas y coordenadas se guardan localmente en el dispositivo y se sincronizan automáticamente al regresar al colegio.<br />Fallo de Batería del Dispositivo: Cada equipo lleva un \"Kit Analógico de Emergencia\" compuesto por el mapa impreso en papel de la zona, una brújula física y una ficha de registro en papel para poder continuar el Raid de forma tradicional si la pantalla se apaga.<br />Inclemencias Climáticas (Lluvia o Calor Extremo): En caso de no poder realizar la salida por el entorno urbano de Lebrija, la Misión 5 se adaptará adaptando el mapa al espacio cubierto del pabellón polideportivo del centro, transformando los retos en enigmas sobre la geografía o historia local sin salir del recinto.<br /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1779961626228-5w2kgfdop</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>💳 Créditos y Descarga (Metadatos, autoría, licencias y archivo editable)</pageName>
+  <odeNavStructureOrder>7</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>💳 Créditos y Descarga (Metadatos, autoría, licencias y archivo editable)</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1779961626228-5w2kgfdop</odePageId>
+      <odeBlockId>block-1779978128822-5kf5hqqiq</odeBlockId>
+      <blockName>Autoría, Licencia y Transferencia Educativa</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1779961626228-5w2kgfdop</odePageId>
+          <odeBlockId>block-1779978128822-5kf5hqqiq</odeBlockId>
+          <odeIdeviceId>idevice-1779978128815-baq8akfvr</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>¡Misión cumplida, Guardianes y Docentes! Hemos llegado al final de nuestra ruta digital. Esta sección está dedicada a reconocer el trabajo de creación de este recurso y a ofrecer las facilidades necesarias para que esta aventura educativa siga viajando y transformando las clases de Educación Física de otros colegios.</p>
+<p>👤 1. Autoría y Reconocimientos<br />Creador de la SdA: Juan José García Ferrete<br />Contexto Educativo: Recurso creado originalmente para el área de Educación Física en el Tercer Ciclo de Educación Primaria.<br />Colaboraciones e Instituciones: Nuestro agradecimiento al Excmo. Ayuntamiento de Lebrija por la conservación de su patrimonio histórico y cultural, cuyas localizaciones han servido de inspiración para los retos motrices de esta SdA (Plaza de España, Castillo de Lebrija, Estatua de Elio Antonio de Nebrija y Parque de San Benito).<br />Bancos de Imágenes y Recursos: Las imágenes y recursos multimedia libres de derechos utilizados en este eXeLearning proceden de Wikimedia Commons, el banco de recursos de la Junta de Andalucía y el catálogo de mapas escolares de Mapant.</p>
+<p><br />🧳 2. Descarga el Archivo Fuente (¡Reutiliza y Adapta!)<br />Este recurso ha sido diseñado con la vocación de ser un Recurso Educativo Abierto (REA). Esto significa que no es un libro cerrado: puedes descargarlo, cambiar los monumentos por los de tu propia localidad, modificar los retos motrices si tienes alumnos con necesidades diferentes o cambiar el número de misiones según tu horario.</p>
+<p>¿Cómo descargar el archivo editable? Haz clic en el enlace de descarga que encontrarás al final de esta página (o en el menú superior en "Archivo &gt; Exportar"). Se descargará un archivo con extensión .elp.<br />¿Cómo abrirlo y modificarlo?</p>
+<p>Descarga e instala el programa gratuito eXeLearning desde su web oficial.<br />Abre el programa, ve a Archivo &gt; Abrir y selecciona el archivo .elp que te has descargado.<br />¡Listo! Ya puedes editar cualquier texto, rúbrica o imagen para adaptarlo a tu colegio.<br /></p>
+<p>🛡️ 3. Licencia de Uso: Creative Commons<br />Para garantizar que este recurso se comparta de forma segura, legal y libre en el ámbito educativo, esta Situación de Aprendizaje se publica bajo la licencia internacional Creative Commons Reconocimiento-CompartirIgual 4.0 (CC BY-SA).</p>
+<p>📜 ¿Qué significa esta licencia para otros profes?</p>
+<p>Compartir: Puedes copiar, distribuir y transmitir este material en cualquier formato.<br />Adaptar: Puedes remezclar, transformar y crear a partir de este material para tus clases, incluso comercialmente.<br />Bajo estas condiciones: Debes reconocer la autoría original de esta SdA y, si transformas o modificas este recurso, estás obligado a distribuir tu obra derivada bajo la misma licencia que el original. ¡Así la cadena de recursos libres nunca se rompe!</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1779978128815-baq8akfvr","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>¡Misión cumplida, Guardianes y Docentes! Hemos llegado al final de nuestra ruta digital. Esta sección está dedicada a reconocer el trabajo de creación de este recurso y a ofrecer las facilidades necesarias para que esta aventura educativa siga viajando y transformando las clases de Educación Física de otros colegios.</p>\n<p>👤 1. Autoría y Reconocimientos<br />Creador de la SdA: Juan José García Ferrete<br />Contexto Educativo: Recurso creado originalmente para el área de Educación Física en el Tercer Ciclo de Educación Primaria.<br />Colaboraciones e Instituciones: Nuestro agradecimiento al Excmo. Ayuntamiento de Lebrija por la conservación de su patrimonio histórico y cultural, cuyas localizaciones han servido de inspiración para los retos motrices de esta SdA (Plaza de España, Castillo de Lebrija, Estatua de Elio Antonio de Nebrija y Parque de San Benito).<br />Bancos de Imágenes y Recursos: Las imágenes y recursos multimedia libres de derechos utilizados en este eXeLearning proceden de Wikimedia Commons, el banco de recursos de la Junta de Andalucía y el catálogo de mapas escolares de Mapant.</p>\n<p><br />🧳 2. Descarga el Archivo Fuente (¡Reutiliza y Adapta!)<br />Este recurso ha sido diseñado con la vocación de ser un Recurso Educativo Abierto (REA). Esto significa que no es un libro cerrado: puedes descargarlo, cambiar los monumentos por los de tu propia localidad, modificar los retos motrices si tienes alumnos con necesidades diferentes o cambiar el número de misiones según tu horario.</p>\n<p>¿Cómo descargar el archivo editable? Haz clic en el enlace de descarga que encontrarás al final de esta página (o en el menú superior en \"Archivo &gt; Exportar\"). Se descargará un archivo con extensión .elp.<br />¿Cómo abrirlo y modificarlo?</p>\n<p>Descarga e instala el programa gratuito eXeLearning desde su web oficial.<br />Abre el programa, ve a Archivo &gt; Abrir y selecciona el archivo .elp que te has descargado.<br />¡Listo! Ya puedes editar cualquier texto, rúbrica o imagen para adaptarlo a tu colegio.<br /></p>\n<p>🛡️ 3. Licencia de Uso: Creative Commons<br />Para garantizar que este recurso se comparta de forma segura, legal y libre en el ámbito educativo, esta Situación de Aprendizaje se publica bajo la licencia internacional Creative Commons Reconocimiento-CompartirIgual 4.0 (CC BY-SA).</p>\n<p>📜 ¿Qué significa esta licencia para otros profes?</p>\n<p>Compartir: Puedes copiar, distribuir y transmitir este material en cualquier formato.<br />Adaptar: Puedes remezclar, transformar y crear a partir de este material para tus clases, incluso comercialmente.<br />Bajo estas condiciones: Debes reconocer la autoría original de esta SdA y, si transformas o modificas este recurso, estás obligado a distribuir tu obra derivada bajo la misma licencia que el original. ¡Así la cadena de recursos libres nunca se rompe!</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-1779961626228-5w2kgfdop</odePageId>
+      <odeBlockId>block-1779978256621-bebs3emq6</odeBlockId>
+      <blockName>Descargar el archivo fuente</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1779961626228-5w2kgfdop</odePageId>
+          <odeBlockId>block-1779978256621-bebs3emq6</odeBlockId>
+          <odeIdeviceId>idevice-1779978256619-m877se3ud</odeIdeviceId>
+          <odeIdeviceTypeName>download-source-file</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-download-package-instructions"><table class="exe-table exe-package-info"><caption>Información general sobre este recurso educativo</caption>
+<tbody>
+<tr>
+<th>Título</th>
+<td class="mceNonEditable exe-prop-locked"><span class="exe-prop-title">Guardianes del Patrimonio: El Mapa Perdido</span></td>
+</tr>
+<tr>
+<th>Descripción</th>
+<td class="mceNonEditable exe-prop-locked"><span class="exe-prop-description">Palabras clave: Orientación, Educación Física, Lebrija, Gamificación, Actionbound</span></td>
+</tr>
+<tr>
+<th>Autoría</th>
+<td class="mceNonEditable exe-prop-locked"><span class="exe-prop-author">Juan José García Ferrete</span></td>
+</tr>
+<tr>
+<th>Licencia</th>
+<td class="mceNonEditable exe-prop-locked"><span class="exe-prop-license">creative commons: attribution - share alike 4.0</span></td>
+</tr>
+</tbody>
+</table>
+<p style="text-align: center;">Este contenido fue creado con <a href="https://exelearning.net/">eXeLearning</a>, el editor libre y de fuente abierta diseñado para crear recursos educativos.</p></div><p class="exe-download-package-link"><a download="exe-package:elp-name" href="exe-package:elp" style="background-color:#107275;color:#ffffff;">Descargar el archivo .elpx</a></p>]]></htmlView>
+          <jsonProperties></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+</odeNavStructures>
+</ode>
